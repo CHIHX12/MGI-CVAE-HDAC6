@@ -6,7 +6,7 @@ Code and data for:
 > \*Corresponding authors.
 > *Interaction-Aware Deep Generative Design with Physics-Guided Zinc-Binding-Group Substitution for
 > Putative CNS-Penetrant HDAC6 Inhibitors.*
-> **[JOURNAL], [YEAR]. DOI: [ARTICLE DOI]**
+> **Journal of the Chinese Chemical Society**, 2026. DOI: [10.1002/jccs.70311](https://doi.org/10.1002/jccs.70311)
 
 This repository contains the curation pipeline, the leakage-controlled evaluation, the docking
 protocol, the trained predictors and the figure scripts, so that every value quoted in the paper can be

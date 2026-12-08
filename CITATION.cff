@@ -55,7 +55,6 @@ preferred-citation:
       family-names: Wu
     - given-names: Feng-Yin
       family-names: Li
-  # TODO before publishing the release: fill in journal, year, volume, pages and DOI
-  journal: FILL_IN_JOURNAL_NAME
+  journal: Journal of the Chinese Chemical Society
   year: 2026
-  doi: FILL_IN_ARTICLE_DOI
+  doi: 10.1002/jccs.70311
