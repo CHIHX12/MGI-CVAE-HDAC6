@@ -32,7 +32,7 @@ regenerated from the raw database downloads included here.
 | `docking/out/` | Per-ligand docking interaction features (`dock_features.jsonl`) |
 | `candidates/` | Generated candidate tables and scoring output |
 | `results/` | Every result table, curation log and run log the paper draws on |
-| `results/final_models/` | The trained predictors (`mlp_ens5.pt`, `mt_ens5.pt`) |
+| `results/final_models/` | All trained predictors: the ECFP6-MLP and multi-task ensembles (`mlp_ens5.pt`, `mt_ens5.pt`) and the CheMeleon and D-MPNN replicates (`chemeleon/`, `dmpnn/`) that make up the consensus |
 
 Scripts are numbered in dependency order. `01*` downloads, `02`–`04` curate and featurise, `05`–`17`
 and `40`–`53` train and evaluate the predictors, `20`–`23` prepare the receptor and dock the library,
@@ -61,8 +61,19 @@ their locations from the environment:
 
 | Variable | Needed by | Meaning |
 |---|---|---|
-| `KRINA_ROOT` | `80`–`85` | A checkout of the `multi_dock_pose_selector` interaction scorer |
+| `CHP_FINAL` | `97` | The graph models; **defaults to `results/final_models/`, so it already works** |
+| `CHEMPROP_BIN` | `78`, `97` | The `chemprop` executable; defaults to `chemprop` on `PATH` |
+| `KRINA_ROOT`, `KRINA_WORK` | `80`–`85` | A checkout of the `multi_dock_pose_selector` interaction scorer, and a scratch directory |
 | `RECEPTOR_PDBQT` | `83` | Prepared receptor PDBQT; defaults to `docking/receptor/receptor_final.pdbqt` |
+| `CHP_RUNS`, `CHP_WORK` | `94` | Chemprop per-split run outputs, not bundled (large) |
+| `LIBDIR` | `121` | The CVAE sampling output; the derived library is already in `data/processed/generated_library_zbg.csv` |
+| `TABPFN_WEIGHTS`, `VINA_GPU_DIR`, `PDB2PQR_BIN`, `HDAC6_PKGS`, `HDAC6_CACHE` | various | External tool weights, builds and caches |
+
+**The consensus predictor is self-contained.** Its three members and the multi-task isoform model are
+all in `results/final_models/`, so `scripts/97_score_candidates.py` reproduces the published candidate
+scores (pIC50 7.79 and 7.46) without any additional download. Only inference weights (`best.pt`) are
+shipped; the Lightning training checkpoints are not needed for any published number and are available
+on request. See `candidates/README.md`.
 
 Other external tools used by the pipeline, to be installed separately: RDKit, PyTorch, AutoDock Vina
 1.1.2 (re-run with 1.2.7), Open Babel, PDB2PQR/PROPKA, Chemprop v2, and PyMOL (open-source build) for
@@ -86,8 +97,10 @@ the curated tables can be approximated but not reproduced.
   obtain it from its own repository. Only our adapter, `scripts/109_drugban_adapted.py`, is included.
 - **COCONUT.** Not redistributed; see above.
 - **The manuscript, figures and supplementary files.** Copyright rests with the publisher.
-- **Intermediate training checkpoints and superseded experiment runs.** Not needed to reproduce any
-  published value. Available from the authors on request.
+- **Lightning training checkpoints and superseded experiment runs.** The `best-*.ckpt` / `last.ckpt`
+  files carry optimiser state and are about 110 MB each; the inference weights (`best.pt`) are included
+  instead. For each replicate `best` and `last` were verified byte-identical. Not needed to reproduce
+  any published value; available from the authors on request.
 - **HDAC4, HDAC5, HDAC7, HDAC9 and HDAC11.** Downloaded during the family sweep but not used in the
   paper, whose multi-task model covers HDAC6 and HDAC1, 2, 3, 8 and 10 only.
 

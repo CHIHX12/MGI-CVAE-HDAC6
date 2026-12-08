@@ -37,7 +37,7 @@ print("\n===== ECFP variants (MLP), TEST, mean±SD over 5 seeds ====="); print(T
 print("\n===== y-scrambled controls (test) ====="); print(M[M.y_shuffled & (M.subset == "test") & M.model.isin(main)][["split", "model", "R2", "MAE", "RMSE"]].round(3).to_string(index=False))
 
 # ---- test error stratified by MinMax similarity to the training set
-K = np.load("/root/hdac6_cache/minmax_kernel.npy"); df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); N = len(df)
+K = np.load(os.environ.get("HDAC6_CACHE", "/tmp/hdac6_cache") + "/minmax_kernel.npy"); df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); N = len(df)
 rows = []
 for sp in sorted(wide.split.unique()):
     trn = np.where(df[sp].values == "train")[0]

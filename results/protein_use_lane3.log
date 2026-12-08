@@ -1,7 +1,7 @@
 ### ACT=gelu MASK=1 ablate
 features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
 BAN padding MASK on (v_net/q_net outputs zeroed at padding)
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
   C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 10 val RMSE 0.747 (best 0.734 @ 8) 513s
   C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 20 val RMSE 0.697 (best 0.697 @ 20) 1028s

@@ -3,7 +3,7 @@ top-pose Vina score, Zn-donor distances and coordination mode, and a residue-res
 (directional hydrogen-bond term and Lennard-Jones 12-6 van der Waals term, AMBER ff14SB-type radii/well depths).
 Receptor: the same prepared 5EDU chain A receptor used for the redocking validation; box 16 x 24 x 20 A centred at (17.2, -44.6, 101.7) A, exhaustiveness 20, 20 poses, 5 seeds.
 Outputs: docking/leads_poses/<tag>_pose1.pdb (and .sdf), results/lead_docking_profile.json, results/lead_residue_energies.csv
-Usage: /root/hdac6_venv/bin/python scripts/117_dock_leads_profile.py"""
+Usage: python scripts/117_dock_leads_profile.py"""
 import json, os, numpy as np, pandas as pd
 from rdkit import Chem, RDLogger
 from rdkit.Chem import AllChem
@@ -12,7 +12,7 @@ from vina import Vina
 import gemmi
 RDLogger.DisableLog("rdApp.*")
 P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); D = f"{P}/docking"; OUTD = f"{D}/leads_poses"; os.makedirs(OUTD, exist_ok=True)
-REC = "/root/chp_work/user_rec/rec_Zn0.pdbqt"                      # receptor of the study protocol (Zn partial charge 0.0)
+REC = os.environ.get("USER_REC_ZN0", "docking/receptor/rec_Zn0.pdbqt")                      # receptor of the study protocol (Zn partial charge 0.0)
 CENTER, BOX, EXH, NPOSE, SEEDS = [17.2, -44.6, 101.7], [16, 24, 20], 20, 20, [1, 2, 3, 4, 5]
 LIG = {"NM1": ("New Molecule 1", "CC(C)(Nc1ncc(C(=O)SO)cc1F)c1ccccc1"),
        "NM2": ("New Molecule 2", "CN1CCc2c(n(Cc3ccc(C(=O)NN)cc3)c3ccccc23)C1"),

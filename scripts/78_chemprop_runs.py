@@ -1,4 +1,4 @@
-"""Chemprop v2 (D-MPNN) from scratch and CheMeleon (foundation model) fine-tuning on the SAME 8:2 splits.  Run with /root/hdac6_venv/bin/python.
+"""Chemprop v2 (D-MPNN) from scratch and CheMeleon (foundation model) fine-tuning on the SAME 8:2 splits.  Run with python.
 Protocol: the TEST set is never used for any choice.  For each split, 5 models are trained, each with a different inner 10 % validation set carved out of the TRAINING part
 (random for random splits, scaffold-grouped for scaffold splits); the checkpoint with the best validation loss is kept; Ens5 = mean of the 5 models.  External set scored once.
 Usage: SPLITS=random82_s0,... VARIANT=dmpnn|chemeleon python 78_chemprop_runs.py"""
@@ -6,7 +6,7 @@ import os, sys, json, subprocess, numpy as np, pandas as pd, time
 from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 from sklearn.model_selection import GroupShuffleSplit
 from scipy.stats import pearsonr
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = "/root/chp_work"; CP = "/root/hdac6_venv/bin/chemprop"
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = os.environ.get("CHP_WORK", "")  # set to the chemprop working directory; CP = os.environ.get("CHEMPROP_BIN", "chemprop")
 d = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); e = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv"); y = d.pIC50.values; ye = e.pIC50.values; scaf = d.scaffold.fillna("").values
 VAR = os.environ.get("VARIANT", "dmpnn"); SPL = os.environ.get("SPLITS", ",".join([f"{k}82_s{s}" for k in ("random", "scaffold") for s in range(5)])).split(",")
 BASEV = VAR.replace("_desc", ""); EXTRA = " --molecule-featurizers v1_rdkit_2d_normalized" if VAR.endswith("_desc") else ""

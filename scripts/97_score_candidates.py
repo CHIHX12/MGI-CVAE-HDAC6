@@ -8,7 +8,7 @@ from rdkit import Chem, DataStructs, RDLogger
 from rdkit.Chem import AllChem, Crippen, Descriptors, rdMolDescriptors as R
 from rdkit.Chem.MolStandardize import rdMolStandardize
 RDLogger.DisableLog("rdApp.*")
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = "/root/chp_work/final"; CP = "/root/hdac6_venv/bin/chemprop"
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = os.environ.get("CHP_FINAL", os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/results/final_models"); CP = os.environ.get("CHEMPROP_BIN", "chemprop")
 inp = sys.argv[1]; pre = sys.argv[2] if len(sys.argv) > 2 else os.path.splitext(inp)[0]
 C = pd.read_csv(inp); assert {"name", "smiles"} <= set(C.columns)
 def std(s):

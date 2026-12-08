@@ -1,5 +1,5 @@
 """ZBG composition of the GENERATED library (recovered from the author's CVAE output files) versus the curated training data -> Fig. 3b.
-Library source: /home/nfsshare_12T/CWH/cvae_final_cocotest/IC50_train_9/  (molecules sampled from the trained CVAE conditioned on pIC50 9 and 10,
+Library source: $LIBDIR/  (molecules sampled from the trained CVAE conditioned on pIC50 9 and 10,
 8,000 samples per checkpoint, checkpoints at epochs 300-1800).  Molecules are deduplicated, validity-checked with RDKit, and classified with the
 same ZBG SMARTS used for the training data (Supplementary Table S2).
 Outputs: data/processed/generated_library_zbg.csv, response/Fig3b_zbg_composition.{png,pdf}"""
@@ -11,7 +11,7 @@ RDLogger.DisableLog("rdApp.*")
 import sys; sys.path.insert(0, '<PROJECT_ROOT>/scripts')
 from figlegend import bottom_legend
 P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT = f"{P}/response"
-LIBDIR = os.environ.get("LIBDIR", "/home/nfsshare_12T/CWH/cvae_final_cocotest/IC50_train_9")
+LIBDIR = os.environ.get("LIBDIR", "")
 PAT = [("hydroxamic acid", "[CX3](=O)[NX3;H1,H0][OX2H1]"), ("o-aminoanilide", "[NH2]c1ccccc1NC(=O)"),
        ("hydrazide", "C(=O)N[NH2]"), ("thiol/thioester", "[SX2;H1,$(S[CX3]=O)]"), ("other N-OH", "[NX3][OX2H1]")]
 PATC = [(n, Chem.MolFromSmarts(s)) for n, s in PAT]

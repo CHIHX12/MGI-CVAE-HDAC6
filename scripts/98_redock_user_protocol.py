@@ -46,8 +46,8 @@ def dock(smiles, label, exh=20, npose=20, seed=1):
     return dict(label=label, score_top1=float(en[0][0]), rmsd_top1=float(rm[0]), rmsd_best=float(np.nanmin(rm)), best_pose_rank=int(np.nanargmin(rm)) + 1, n_lt2=int((rm < 2).sum()), zn_dist_all=[round(x, 2) for x in zd], rmsd_all=[round(float(x), 2) for x in rm], scores=[round(float(e[0]), 2) for e in en])
 
 import os, re
-src = os.environ.get("RECEPTOR_PDBQT", "docking/receptor/receptor_final.pdbqt"); os.makedirs("/root/chp_work/user_rec", exist_ok=True)
-p0 = "/root/chp_work/user_rec/rec_Zn0.pdbqt"; p2 = "/root/chp_work/user_rec/rec_Zn2.pdbqt"; txt = open(src).read(); open(p0, "w").write(txt)
+src = os.environ.get("RECEPTOR_PDBQT", "docking/receptor/receptor_final.pdbqt"); os.makedirs(os.environ.get("USER_REC_DIR", "docking/receptor"), exist_ok=True)
+p0 = os.environ.get("USER_REC_ZN0", "docking/receptor/rec_Zn0.pdbqt"); p2 = os.environ.get("USER_REC_ZN2", "docking/receptor/rec_Zn2.pdbqt"); txt = open(src).read(); open(p0, "w").write(txt)
 open(p2, "w").write("\n".join((l[:70] + "  2.000" + l[76:]) if (l.startswith("HETATM") and l[12:16].strip() == "ZN") else l for l in txt.split("\n")))
 res = []
 for name, path in (("user receptor (Zn charge 0.0)", p0), ("user receptor with Zn +2", p2)):

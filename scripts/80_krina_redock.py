@@ -6,7 +6,7 @@ from rdkit import Chem, RDLogger
 from rdkit.Chem import AllChem
 from meeko import MoleculePreparation, PDBQTWriterLegacy, PDBQTMolecule, RDKitMolCreate
 RDLogger.DisableLog("rdApp.*")
-D = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/docking"; W = "/root/krina_hdac6"; ENG = "/root/vgpu_build/AutoDock-Vina-GPU-2.1"; pk = json.load(open(f"{D}/receptor/pocket.json"))
+D = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/docking"; W = os.environ.get("KRINA_WORK", "/tmp/krina_hdac6"); ENG = os.environ.get("VINA_GPU_DIR", "")  # set to your AutoDock-Vina-GPU build; pk = json.load(open(f"{D}/receptor/pocket.json"))
 SMI = "C[C@H](/C=C(\\C)/C=C/C(=O)NO)C(=O)c1ccc(cc1)N(C)C"
 ref = Chem.RemoveHs(AllChem.AssignBondOrdersFromTemplate(Chem.MolFromSmiles(SMI), Chem.MolFromPDBFile(f"{D}/receptor/A_TSA_crystal.pdb")))
 def generic(m):

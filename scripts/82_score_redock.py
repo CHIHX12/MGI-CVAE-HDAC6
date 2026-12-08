@@ -4,7 +4,7 @@ KR = os.environ.get("KRINA_ROOT", "")  # set to your multi_dock_pose_selector ch
 sys.path[:0] = [f"{KR}/interaction_pattern", f"{KR}/docking/vina", f"{KR}/scripts", f"{KR}/krina"]
 from scoring import PoseScorer
 from consensus import vina_score
-W = "/root/krina_hdac6"; D = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/docking"; pk = json.load(open(f"{D}/receptor/pocket.json")); rm = json.load(open(f"{W}/redock_poses/rmsd.json"))
+W = os.environ.get("KRINA_WORK", "/tmp/krina_hdac6"); D = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/docking"; pk = json.load(open(f"{D}/receptor/pocket.json")); rm = json.load(open(f"{W}/redock_poses/rmsd.json"))
 c = np.array(pk["center"]); half = np.array(pk["size"]) / 2; axes = [np.linspace(c[k] - half[k], c[k] + half[k], 5) for k in range(3)]; site = np.array(np.meshgrid(*axes, indexing="ij")).reshape(3, -1).T
 sc = PoseScorer(f"{D}/receptor/receptor.pdbqt", prefer_gpu=True, verbose=False, site_coords=site)
 for run in sorted(rm):

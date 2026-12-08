@@ -23,7 +23,7 @@ print("\nY-SCRAMBLED controls (test):")
 print(M[M.y_shuffled & (M.subset == "test")][["split", "model", "R2", "RMSE"]].round(3).to_string(index=False))
 
 # ---- performance stratified by similarity to training set (MinMax similarity from cached kernel)
-K = np.load("/root/hdac6_cache/minmax_kernel.npy")
+K = np.load(os.environ.get("HDAC6_CACHE", "/tmp/hdac6_cache") + "/minmax_kernel.npy")
 df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits.csv"); N = len(df)
 pr = pd.read_csv(f"{R}/predictions_test_ext.csv.gz"); pr = pr[~pr.y_shuffled]
 rows = []

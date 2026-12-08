@@ -1,5 +1,5 @@
 """MiniMol (graphcore-research, GINE, 10 M parameters, pre-trained on >3,300 biological/quantum tasks, ~6 M molecules): 512-d fingerprints for the HDAC6 set, external set and unlabeled pool.
-No HDAC label information is used (frozen).  Run with /root/mm_venv/bin/python."""
+No HDAC label information is used (frozen).  Run with python."""
 import os
 import numpy as np, pandas as pd, torch
 from minimol import Minimol

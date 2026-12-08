@@ -1,5 +1,5 @@
 import os
-import sys; sys.path.insert(0, "/root/hdac6_pkgs")
+import sys; sys.path[:0] = [p for p in [__import__("os").environ.get("HDAC6_PKGS", "")] if p]
 import pandas as pd, numpy as np
 from docx import Document
 from docx.shared import Pt, Cm

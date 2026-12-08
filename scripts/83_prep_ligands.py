@@ -1,9 +1,9 @@
-"""Strict ligand preparation for the KRINA GPU screen (one PDBQT per ligand-isomer, written to local disk /root/krina_hdac6/ligs).
+"""Strict ligand preparation for the KRINA GPU screen (one PDBQT per ligand-isomer, written to local disk $KRINA_WORK/ligs).
  standardised neutral parent -> ionisation at pH 7.4 (Dimorphite-DL; hydroxamic acid stays neutral) -> unspecified stereocentres enumerated (<=2 isomers, seeded)
  -> Hs, ETKDGv3 + MMFF94 -> Meeko PDBQT (Gasteiger).   Names: c<i>_i<k> (ChEMBL curated table row i), e<i>_i<k> (external set row i)."""
 import os, sys, hashlib, json, numpy as np, pandas as pd
 from multiprocessing import Pool
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT = "/root/krina_hdac6/ligs"; os.makedirs(OUT, exist_ok=True)
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT = os.environ.get("KRINA_WORK", "/tmp/krina_hdac6") + "/ligs"; os.makedirs(OUT, exist_ok=True)
 def work(a):
     from rdkit import Chem, RDLogger
     from rdkit.Chem import AllChem
@@ -29,5 +29,5 @@ if __name__ == "__main__":
     d = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); e = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv")
     jobs = [(f"c{i}", s) for i, s in enumerate(d.smiles)] + [(f"e{i}", s) for i, s in enumerate(e.smiles)]
     with Pool(28) as pool: res = pool.map(work, jobs, chunksize=20)
-    json.dump(res, open("/root/krina_hdac6/prep_report.json", "w")); n = np.array([r["n"] for r in res])
+    json.dump(res, open(os.environ.get("KRINA_WORK", "/tmp/krina_hdac6") + "/prep_report.json", "w")); n = np.array([r["n"] for r in res])
     print("ligands", len(res), "| with >=1 PDBQT", int((n > 0).sum()), "| PDBQT files", int(n.sum()), "| failed", int((n == 0).sum()), "| errors", sum("err" in r for r in res))

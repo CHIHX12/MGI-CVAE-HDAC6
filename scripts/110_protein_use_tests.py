@@ -10,7 +10,7 @@ MODE=loio   : leave-one-isoform-out.  For each isoform in LOIO (default HDAC10):
               (i) protein-blind baseline  = mean of the model's predictions over the trained proteins,
               (ii) nearest-sequence baseline = prediction of the trained protein with highest 3-mer Jaccard similarity,
               (iii) constant (training mean).    -> results/metrics_loio{TAG}.csv
-Usage: ACT=relu|gelu (all activations; optimiser is AdamW, wd 1e-2, in both cases) MODE=ablate|loio MASK=0|1 (1 = mask padded atoms/residues inside BAN; DrugBAN original has no mask) VARIANT=C_CheMeleon EPOCHS=100 LR=5e-5 NCB=16 TAG=_x /root/hdac6_venv/bin/python 110_protein_use_tests.py   (LOAD=1 reuses results/ckpt)"""
+Usage: ACT=relu|gelu (all activations; optimiser is AdamW, wd 1e-2, in both cases) MODE=ablate|loio MASK=0|1 (1 = mask padded atoms/residues inside BAN; DrugBAN original has no mask) VARIANT=C_CheMeleon EPOCHS=100 LR=5e-5 NCB=16 TAG=_x python 110_protein_use_tests.py   (LOAD=1 reuses results/ckpt)"""
 import os, json, time, itertools, numpy as np, pandas as pd, torch, torch.nn as nn, torch.nn.functional as Fn
 from rdkit import Chem, RDLogger
 from rdkit.Chem.Scaffolds import MurckoScaffold

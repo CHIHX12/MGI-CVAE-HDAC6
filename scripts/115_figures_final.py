@@ -1,7 +1,7 @@
 """Final manuscript figures at 1200 dpi (PNG + vector PDF), journal styling, panel labels a/b/c.
   Fig. 2  parity plots of the consensus predictor: (a) random-split test, (b) scaffold-split test, (c) external BindingDB set
   Fig. 4  LogP-TPSA plane: CNS window, reference inhibitors (one calculation method), the two leads; marker area proportional to computed LogBB
-Usage: /root/hdac6_venv/bin/python scripts/115_figures_final.py            [env LIB=<generated library csv>]
+Usage: python scripts/115_figures_final.py            [env LIB=<generated library csv>]
 """
 import os, numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
@@ -11,7 +11,7 @@ from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 
 import sys; sys.path.insert(0, '<PROJECT_ROOT>/scripts')
 from figlegend import bottom_legend
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT = f"{P}/response"; W = "/root/chp_work/runs"
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT = f"{P}/response"; W = os.environ.get("CHP_RUNS", "")  # set to the chemprop run directory
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.linewidth": 0.8, "axes.labelsize": 9,
                      "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 7.5, "legend.frameon": False,
                      "xtick.direction": "out", "ytick.direction": "out", "savefig.bbox": "tight", "pdf.fonttype": 42})

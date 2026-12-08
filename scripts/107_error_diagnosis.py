@@ -2,7 +2,7 @@
 import os
 import numpy as np, pandas as pd
 from sklearn.metrics import r2_score
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = "/root/chp_work/runs"
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = os.environ.get("CHP_RUNS", "")  # set to the chemprop run directory
 d = pd.read_csv(f"{P}/data/processed/HDAC6_zbg_class.csv"); Pr = pd.read_csv(f"{P}/results/predictions_tuned_v2_ecfp6_cnt.csv.gz"); Pr = Pr[(~Pr.y_shuffled) & (Pr.model == "Ens5")]
 def load(var, sp):
     od = f"{W}/{var}_{sp}/out"; return np.mean([pd.read_csv(f"{od}/replicate_{k}/model_0/test_predictions.csv").pIC50.values for k in range(5)], 0)

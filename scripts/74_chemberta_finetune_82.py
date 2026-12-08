@@ -2,7 +2,7 @@
 physico-chemical regression, no HDAC data) + a regression head on the mean-pooled last layer.  8:2, no validation set; stopping epoch chosen by 3-fold CV inside the TRAIN part
 (KFold random / GroupKFold scaffold); final = 5 seeds on the whole train part, Ens5 = mean; test and external scored once.  encoder lr 5e-5, head lr 1e-3, AdamW wd 0.01, linear warm-up/decay not used.
 Usage: SPLITS=random82_s0 EPOCHS=20 python 74_chemberta_finetune_82.py"""
-import sys, os, time, copy; sys.path.insert(0, "/root/hdac6_pkgs")
+import sys, os, time, copy; sys.path[:0] = [p for p in [__import__("os").environ.get("HDAC6_PKGS", "")] if p]
 import numpy as np, pandas as pd, torch, torch.nn as nn, torch.nn.functional as Fn
 from transformers import AutoTokenizer, AutoModel
 from sklearn.model_selection import KFold, GroupKFold

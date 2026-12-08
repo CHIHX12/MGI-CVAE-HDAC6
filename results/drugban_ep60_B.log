@@ -5,16 +5,16 @@ Traceback (most recent call last):
   File "<PROJECT_ROOT>/scripts/109_drugban_adapted.py", line 54, in chem_states
     with torch.no_grad(): H = mp(bm)
                               ^^^^^^
-  File "/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/hdac6_venv/lib/python3.11/site-packages/chemprop/nn/message_passing/base.py", line 205, in forward
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/chemprop/nn/message_passing/base.py", line 205, in forward
     M = self.message(H, bmg)
         ^^^^^^^^^^^^^^^^^^^^
-  File "/root/hdac6_venv/lib/python3.11/site-packages/chemprop/nn/message_passing/mixins.py", line 12, in message
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/chemprop/nn/message_passing/mixins.py", line 12, in message
     index_torch = bmg.edge_index[1].unsqueeze(1).repeat(1, H.shape[1])
                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 266.00 MiB. GPU 0 has a total capacity of 23.53 GiB of which 161.56 MiB is free. Process 2697918 has 1.03 GiB memory in use. Process 2697917 has 920.00 MiB memory in use. Process 2697911 has 878.00 MiB memory in use. Process 2697915 has 796.00 MiB memory in use. Process 2697913 has 1000.00 MiB memory in use. Process 2697916 has 798.00 MiB memory in use. Process 2699540 has 574.00 MiB memory in use. Process 2704123 has 398.00 MiB memory in use. Process 2704180 has 398.00 MiB memory in use. Including non-PyTorch memory, this process has 3.22 GiB memory in use. Process 2704283 has 4.09 GiB memory in use. Process 2704287 has 5.09 GiB memory in use. Process 2704289 has 3.83 GiB memory in use. Process 2704618 has 398.00 MiB memory in use. Of the allocated memory 1.80 GiB is allocated by PyTorch, and 999.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

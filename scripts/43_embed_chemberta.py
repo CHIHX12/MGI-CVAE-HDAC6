@@ -1,7 +1,7 @@
 """Frozen ChemBERTa-77M-MTR (DeepChem; RoBERTa pretrained on 77M PubChem SMILES with multi-task physchem regression) embeddings:
 mean-pooled (attention-masked) last hidden state, 384-d.  Input = standardised neutral parent SMILES.  No fine-tuning (frozen) -> no label information used."""
 import os
-import sys; sys.path.insert(0, "/root/hdac6_pkgs")
+import sys; sys.path[:0] = [p for p in [__import__("os").environ.get("HDAC6_PKGS", "")] if p]
 import numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModel
 P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); d = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); e = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv")

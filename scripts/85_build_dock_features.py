@@ -5,7 +5,7 @@ Compounds without a docking result (89 failed 3D prep, 2 above the torsion limit
 import os
 import json, re, collections, numpy as np, pandas as pd
 P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); R = {}
-for l in open("/root/krina_hdac6/dock_patterns.jsonl"):
+for l in open(os.environ.get("KRINA_WORK", "/tmp/krina_hdac6") + "/dock_patterns.jsonl"):
     j = json.loads(l); R[j["id"]] = j
 nh, ne = 5810, 1425; TERMS = "HVIEPM"
 def parse(pat):

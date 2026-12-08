@@ -13,7 +13,7 @@ open(f"{P}/response/table2_neural_models.txt", "w").write("\n".join(lines)); pri
 # parity figure for the consensus (one representative split each)
 d = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); e = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv"); y = d.pIC50.values; ye = e.pIC50.values
 Pr = pd.read_csv(f"{P}/results/predictions_tuned_v2_ecfp6_cnt.csv.gz"); Pr = Pr[(~Pr.y_shuffled) & (Pr.model == "Ens5")]
-W = "/root/chp_work/runs"
+W = os.environ.get("CHP_RUNS", "")  # set to the chemprop run directory
 def load(var, sp):
     od = f"{W}/{var}_{sp}/out"; T = np.mean([pd.read_csv(f"{od}/replicate_{k}/model_0/test_predictions.csv").pIC50.values for k in range(5)], 0); E = np.mean([pd.read_csv(f"{W}/{var}_{sp}/ext_pred_{k}.csv").iloc[:, -1].values for k in range(5)], 0); return T, E
 fig, ax = plt.subplots(1, 3, figsize=(13, 4.2))

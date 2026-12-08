@@ -30,7 +30,7 @@ print("\n===== y-scrambled controls (test, Ens5) =====")
 print(M[M.y_shuffled & (M.subset == "test") & (M.who == "Ens5")][["repr", "split", "R2", "MAE", "RMSE"]].round(3).to_string(index=False))
 
 # ---- similarity-stratified error (main representation)
-K = np.load("/root/hdac6_cache/minmax_kernel.npy"); df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); N = len(df)
+K = np.load(os.environ.get("HDAC6_CACHE", "/tmp/hdac6_cache") + "/minmax_kernel.npy"); df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); N = len(df)
 pr = pd.read_csv(f"{R}/predictions_tuned_v2_ecfp4_cnt.csv.gz"); pr = pr[~pr.y_shuffled]; rows = []
 for sp in sorted(pr.split.unique()):
     trn = np.where(df[sp].values == "train")[0]

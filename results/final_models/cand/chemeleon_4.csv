@@ -1,0 +1,7 @@
+smiles,pIC50
+CC(C)(Nc1ncc(C(=O)SO)cc1F)c1ccccc1,8.200515
+CN1CCc2c(n(Cc3ccc(C(=O)NN)cc3)c3ccccc23)C1,6.6541386
+CC(C)(Nc1ncc(C(=O)S[O])cc1F)c1ccccc1,7.5412793
+CN1CCc2c(n(Cc3ccc(C(=O)[N][N])cc3)c3ccccc23)C1,7.113002
+CC(C)(Nc1ncc(C(=O)NO)cc1F)c1ccccc1,8.912517
+CN1CCc2c(n(Cc3ccc(C(=O)NO)cc3)c3ccccc23)C1,7.9124503

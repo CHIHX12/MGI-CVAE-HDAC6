@@ -1,11 +1,11 @@
 """TabPFN (transformer pre-trained on synthetic tabular tasks; in-context regression, no gradient training on HDAC6) on molecular feature sets, same 8:2 splits.
 Feature sets: desc (190 RDKit descriptors), minimol (512 MiniMol embedding), desc+minimol.  Weights: TabPFN-v2 (Prior Labs License) and TabPFN-2.5 (research / non-commercial licence).
-No validation set; no hyper-parameter selection on test/external (library defaults).  Run with /root/tp_venv/bin/python.  Output: results/metrics_tabpfn.csv"""
+No validation set; no hyper-parameter selection on test/external (library defaults).  Run with python.  Output: results/metrics_tabpfn.csv"""
 import os, sys, time, numpy as np, pandas as pd
 from tabpfn import TabPFNRegressor
 from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 from scipy.stats import pearsonr
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = "/root/tabpfn_w"
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = os.environ.get("TABPFN_WEIGHTS", "")  # set to the TabPFN weight cache
 d = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits82.csv"); e = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv"); y = d.pIC50.values.astype(np.float32); ye = e.pIC50.values.astype(np.float32)
 FX = np.load(f"{P}/data/processed/HDAC6_features_extra.npz"); FM = np.load(f"{P}/data/processed/HDAC6_features_minimol.npz")
 def clean(a): return np.clip(np.nan_to_num(a.astype(np.float64), nan=0.0, posinf=0, neginf=0), -1e6, 1e6).astype(np.float32)

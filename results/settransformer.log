@@ -1,6 +1,6 @@
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 random82_s0: CV stop epoch 80 (cv rmse 0.674) 69s
                 model       split subset  epochs     R2   MAE  RMSE  Pearson
@@ -8,7 +8,7 @@ random82_s0: CV stop epoch 80 (cv rmse 0.674) 69s
   SetTransformer_Ens5 random82_s0    ext      80 -0.577 0.615 0.789    0.380
 SetTransformer_single random82_s0   test      80  0.591 0.469 0.668    0.791
 SetTransformer_single random82_s0    ext      80 -1.385 0.761 0.970    0.316
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 random82_s1: CV stop epoch 75 (cv rmse 0.681) 244s
                 model       split subset  epochs     R2   MAE  RMSE  Pearson
@@ -16,7 +16,7 @@ random82_s1: CV stop epoch 75 (cv rmse 0.681) 244s
   SetTransformer_Ens5 random82_s1    ext      75 -0.587 0.623 0.792    0.355
 SetTransformer_single random82_s1   test      75  0.631 0.439 0.621    0.804
 SetTransformer_single random82_s1    ext      75 -1.509 0.797 0.995    0.232
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 random82_s2: CV stop epoch 75 (cv rmse 0.683) 446s
                 model       split subset  epochs     R2   MAE  RMSE  Pearson
@@ -24,7 +24,7 @@ random82_s2: CV stop epoch 75 (cv rmse 0.683) 446s
   SetTransformer_Ens5 random82_s2    ext      75 -0.583 0.618 0.791    0.302
 SetTransformer_single random82_s2   test      75  0.616 0.465 0.659    0.801
 SetTransformer_single random82_s2    ext      75 -1.033 0.690 0.896    0.262
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 random82_s3: CV stop epoch 45 (cv rmse 0.694) 647s
                 model       split subset  epochs     R2   MAE  RMSE  Pearson
@@ -32,7 +32,7 @@ random82_s3: CV stop epoch 45 (cv rmse 0.694) 647s
   SetTransformer_Ens5 random82_s3    ext      45 -0.793 0.661 0.841    0.316
 SetTransformer_single random82_s3   test      45  0.611 0.465 0.650    0.791
 SetTransformer_single random82_s3    ext      45 -1.058 0.708 0.901    0.305
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 random82_s4: CV stop epoch 80 (cv rmse 0.685) 793s
                 model       split subset  epochs     R2   MAE  RMSE  Pearson
@@ -40,7 +40,7 @@ random82_s4: CV stop epoch 80 (cv rmse 0.685) 793s
   SetTransformer_Ens5 random82_s4    ext      80 -0.552 0.608 0.783    0.356
 SetTransformer_single random82_s4   test      80  0.647 0.452 0.638    0.818
 SetTransformer_single random82_s4    ext      80 -0.987 0.712 0.886    0.329
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 scaffold82_s0: CV stop epoch 70 (cv rmse 0.764) 1005s
                 model         split subset  epochs     R2   MAE  RMSE  Pearson
@@ -48,7 +48,7 @@ scaffold82_s0: CV stop epoch 70 (cv rmse 0.764) 1005s
   SetTransformer_Ens5 scaffold82_s0    ext      70 -0.639 0.628 0.804    0.324
 SetTransformer_single scaffold82_s0   test      70  0.472 0.558 0.773    0.719
 SetTransformer_single scaffold82_s0    ext      70 -1.126 0.714 0.916    0.296
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 scaffold82_s1: CV stop epoch 45 (cv rmse 0.768) 1197s
                 model         split subset  epochs     R2   MAE  RMSE  Pearson
@@ -56,7 +56,7 @@ scaffold82_s1: CV stop epoch 45 (cv rmse 0.768) 1197s
   SetTransformer_Ens5 scaffold82_s1    ext      45 -0.545 0.609 0.781    0.330
 SetTransformer_single scaffold82_s1   test      45  0.509 0.518 0.706    0.743
 SetTransformer_single scaffold82_s1    ext      45 -1.396 0.750 0.973    0.242
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 scaffold82_s2: CV stop epoch 25 (cv rmse 0.801) 1342s
                 model         split subset  epochs     R2   MAE  RMSE  Pearson
@@ -64,7 +64,7 @@ scaffold82_s2: CV stop epoch 25 (cv rmse 0.801) 1342s
   SetTransformer_Ens5 scaffold82_s2    ext      25 -0.232 0.541 0.697    0.389
 SetTransformer_single scaffold82_s2   test      25  0.411 0.603 0.813    0.708
 SetTransformer_single scaffold82_s2    ext      25 -0.543 0.613 0.780    0.395
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 scaffold82_s3: CV stop epoch 40 (cv rmse 0.765) 1446s
                 model         split subset  epochs     R2   MAE  RMSE  Pearson
@@ -72,7 +72,7 @@ scaffold82_s3: CV stop epoch 40 (cv rmse 0.765) 1446s
   SetTransformer_Ens5 scaffold82_s3    ext      40 -0.570 0.615 0.787    0.339
 SetTransformer_single scaffold82_s3   test      40  0.499 0.572 0.788    0.728
 SetTransformer_single scaffold82_s3    ext      40 -0.636 0.623 0.804    0.317
-/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+<PYTHON_ENV>/lib/python3.10/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
   warnings.warn(
 scaffold82_s4: CV stop epoch 65 (cv rmse 0.774) 1558s
                 model         split subset  epochs     R2  MAE  RMSE  Pearson

@@ -1,5 +1,5 @@
 """PyMOL (OPEN-SOURCE build, no evaluation watermark) renders of the docked lead poses for Fig. 5 (run with the interpreter that provides PyMOL:
-/root/hdac6_venv/bin/python scripts/119_pymol_render.py).  Ray-traced at 1920 x 1080."""
+python scripts/119_pymol_render.py).  Ray-traced at 1920 x 1080."""
 import sys, os
 import pymol
 from pymol import cmd

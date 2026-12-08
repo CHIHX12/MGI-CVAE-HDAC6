@@ -16,7 +16,7 @@ from sklearn.svm import SVR
 from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 from scipy.stats import pearsonr, spearmanr
 import xgboost as xgb
-P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); CACHE = "/root/hdac6_cache"; os.makedirs(CACHE, exist_ok=True)
+P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); CACHE = os.environ.get("HDAC6_CACHE", "/tmp/hdac6_cache"); os.makedirs(CACHE, exist_ok=True)
 df = pd.read_csv(f"{P}/data/processed/HDAC6_clean_with_splits.csv")
 ext = pd.read_csv(f"{P}/data/processed/HDAC6_external_with_scaffold.csv")
 F = np.load(f"{P}/data/processed/HDAC6_features.npz")

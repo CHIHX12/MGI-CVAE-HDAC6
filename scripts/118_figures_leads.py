@@ -3,7 +3,7 @@
   Fig. 5  (a,b) 2D structures with the ZBG highlighted; (c) Zn-donor distance of every ranked pose; (d) docked pose of each lead in the catalytic pocket
   Fig. 6  residue-resolved interaction energies (Eqs 1-2) of the best-scoring pose and, for leads whose best pose is not zinc-bound, of the best zinc-bound pose
 Outputs: response/Fig5_leads.{png,pdf}, response/Fig6_interaction_profile.{png,pdf}, results/lead_pose_table.csv
-Usage: /root/hdac6_venv/bin/python scripts/118_figures_leads.py"""
+Usage: python scripts/118_figures_leads.py"""
 import os, json, numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -18,7 +18,7 @@ RDLogger.DisableLog("rdApp.*")
 import sys; sys.path.insert(0, '<PROJECT_ROOT>/scripts')
 from figlegend import bottom_legend
 P = os.environ.get("HDAC6_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); D = f"{P}/docking"; OUT = f"{P}/response"; W = f"{D}/leads_poses"; os.makedirs(W, exist_ok=True)
-REC = "/root/chp_work/user_rec/rec_Zn0.pdbqt"; CENTER, BOX = [17.2, -44.6, 101.7], [16, 24, 20]
+REC = os.environ.get("USER_REC_ZN0", "docking/receptor/rec_Zn0.pdbqt"); CENTER, BOX = [17.2, -44.6, 101.7], [16, 24, 20]
 _z = gemmi.read_structure(f"{D}/receptor/A_zn.pdb")[0]["A"][0][0].pos; ZN = np.array([_z.x, _z.y, _z.z])
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.labelsize": 9, "xtick.labelsize": 7.5,
                      "ytick.labelsize": 7.5, "legend.fontsize": 7, "legend.frameon": False, "savefig.bbox": "tight", "pdf.fonttype": 42})

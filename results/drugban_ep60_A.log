@@ -1,15 +1,15 @@
 features built 40s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Traceback (most recent call last):
   File "<PROJECT_ROOT>/scripts/109_drugban_adapted.py", line 131, in <module>
     opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(m.parameters(), 5.0); opt.step()
                      ^^^^^^^^^^^^^^^
-  File "/root/hdac6_venv/lib/python3.11/site-packages/torch/_tensor.py", line 648, in backward
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/torch/_tensor.py", line 648, in backward
     torch.autograd.backward(
-  File "/root/hdac6_venv/lib/python3.11/site-packages/torch/autograd/__init__.py", line 353, in backward
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/torch/autograd/__init__.py", line 353, in backward
     _engine_run_backward(
-  File "/root/hdac6_venv/lib/python3.11/site-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+  File "<PYTHON_ENV>/lib/python3.11/site-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 222.00 MiB. GPU 0 has a total capacity of 23.53 GiB of which 61.56 MiB is free. Process 2697918 has 1.03 GiB memory in use. Process 2697917 has 920.00 MiB memory in use. Process 2697911 has 878.00 MiB memory in use. Process 2697915 has 796.00 MiB memory in use. Process 2697913 has 1000.00 MiB memory in use. Process 2697916 has 798.00 MiB memory in use. Process 2699540 has 574.00 MiB memory in use. Process 2704123 has 398.00 MiB memory in use. Including non-PyTorch memory, this process has 4.05 GiB memory in use. Process 2704287 has 7.22 GiB memory in use. Process 2704289 has 4.67 GiB memory in use. Process 2704618 has 398.00 MiB memory in use. Process 2704762 has 398.00 MiB memory in use. Process 2704803 has 398.00 MiB memory in use. Of the allocated memory 3.24 GiB is allocated by PyTorch, and 361.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

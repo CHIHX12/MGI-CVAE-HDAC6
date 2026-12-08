@@ -18,6 +18,6 @@ for name, res in (("A_zn", zn), ("A_TSA_crystal", tsa)):
     s = gemmi.Structure(); mm = gemmi.Model("1"); c = gemmi.Chain("A"); c.add_residue(res); mm.add_chain(c); s.add_model(mm); s.write_pdb(f"{D}/{name}.pdb")
 nres = len(nc); print("protein residues kept:", nres, "first/last:", nc[0].seqid.num, nc[nres - 1].seqid.num, "| waters removed:", n_wat)
 # PDB2PQR + PROPKA at pH 7.4
-r = subprocess.run(["/root/hdac6_venv/bin/pdb2pqr", "--ff=AMBER", "--ffout=AMBER", "--with-ph=7.4", "--titration-state-method=propka", "--keep-chain",
+r = subprocess.run([os.environ.get("PDB2PQR_BIN", "pdb2pqr30"), "--ff=AMBER", "--ffout=AMBER", "--with-ph=7.4", "--titration-state-method=propka", "--keep-chain",
                     "--drop-water", "--pdb-output", f"{D}/A_protein_H.pdb", f"{D}/A_protein_noH.pdb", f"{D}/A_protein_H.pqr"], capture_output=True, text=True)
 print(r.stdout[-600:], r.stderr[-1500:])

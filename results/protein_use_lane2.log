@@ -1,7 +1,7 @@
 ### MODE=loio MASK=0 EPOCHS=100 TAG=_c_nomask LOIO=HDAC10
 features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
 LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
   LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 10 val RMSE 0.703 (best 0.703 @ 10) 476s
   LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 20 val RMSE 0.658 (best 0.631 @ 15) 940s
@@ -21,7 +21,7 @@ LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
 features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
 BAN padding MASK on (v_net/q_net outputs zeroed at padding)
 LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
   LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 10 val RMSE 0.669 (best 0.669 @ 10) 485s
   LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 20 val RMSE 0.653 (best 0.629 @ 19) 971s

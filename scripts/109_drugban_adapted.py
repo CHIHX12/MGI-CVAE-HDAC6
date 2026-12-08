@@ -1,4 +1,4 @@
-"""DrugBAN (original BANLayer/MLPDecoder) adapted: BiLSTM protein encoder, GCN or CheMeleon ligand encoder, regression + optional ranking loss; over the HDAC family (HDAC1-11) with (i) an auxiliary same-drug / different-protein RANKING loss and (ii) a CheMeleon ligand encoder.  Run with /root/hdac6_venv/bin/python.
+"""DrugBAN (original BANLayer/MLPDecoder) adapted: BiLSTM protein encoder, GCN or CheMeleon ligand encoder, regression + optional ranking loss; over the HDAC family (HDAC1-11) with (i) an auxiliary same-drug / different-protein RANKING loss and (ii) a CheMeleon ligand encoder.  Run with python.
 Variants (same splits, seeds, epochs):   A GCN ligand | B GCN + rank | C CheMeleon ligand | D CheMeleon + rank
  Ligand encoders: GCN = 3 dense GCN layers on RDKit atom features;  CheMeleon = FROZEN CheMeleon D-MPNN (1 M PubChem molecules, 1,613 Mordred targets) atom states (2048-d) -> learnable Linear(2048->128).
  Protein: UniProt sequence -> embedding -> BiLSTM (per-residue).   Fusion: low-rank bilinear attention (G=2, rank 64).   Head: MLP -> pIC50 (global z-score).

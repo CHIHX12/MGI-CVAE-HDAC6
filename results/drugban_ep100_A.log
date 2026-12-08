@@ -1,5 +1,5 @@
 features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
   random82_s0 A_GCN ep 10 val RMSE 1.055 (best 1.009 @ 8) 521s
   random82_s0 A_GCN ep 20 val RMSE 0.919 (best 0.918 @ 19) 1021s
@@ -12,7 +12,7 @@ features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs
   random82_s0 A_GCN ep 90 val RMSE 0.751 (best 0.736 @ 81) 4517s
   random82_s0 A_GCN ep 100 val RMSE 0.712 (best 0.712 @ 100) 5017s
 RESULT {'split': 'random82_s0', 'variant': 'A_GCN', 'best_epoch': 100, 'R2': 0.53, 'MAE': 0.548, 'AUC_100nM_vs_10uM': 0.962, 'ext_R2': -0.956, 'ext_MAE': 0.701, 'kendall_tau': 0.573, 'pair_order_acc': np.float64(0.856), 'sel_pearson': 0.692, 'secs': 5021.566}
-/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+<PYTHON_ENV>/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
   scaffold82_s0 A_GCN ep 10 val RMSE 0.933 (best 0.933 @ 10) 484s
   scaffold82_s0 A_GCN ep 20 val RMSE 0.832 (best 0.832 @ 20) 970s
