@@ -1,0 +1,48 @@
+LICENCE AND ATTRIBUTION FOR THE DATA FILES
+==========================================
+
+The code in scripts/ is MIT licensed (see LICENSE). The data files are NOT, because
+they are adaptations of third-party databases whose terms propagate.
+
+1. ChEMBL-DERIVED FILES  --  Creative Commons Attribution-ShareAlike 3.0 Unported
+   Applies to: data/raw/chembl_*.csv, data/processed/HDAC*_clean.csv and every file
+   derived from them, including the splits, feature matrices, curation logs and
+   result tables in results/.
+
+   Source: ChEMBL, EMBL-EBI. Targets CHEMBL1865 (HDAC6), CHEMBL325 (HDAC1),
+   CHEMBL1937 (HDAC2), CHEMBL1829 (HDAC3), CHEMBL3192 (HDAC8), CHEMBL5103 (HDAC10).
+   Retrieved via the ChEMBL web services on 12 November 2026.
+
+   ChEMBL is released under CC BY-SA 3.0 Unported. Share-alike propagates to
+   adaptations, so these files are redistributed under the SAME licence, and anyone
+   redistributing them further is bound by the same condition. They may NOT be
+   relicensed under MIT, CC0 or CC BY.
+
+   Note also that ChEMBL includes some physicochemical properties computed with
+   commercial software; users relying on such values should check ChEMBL's own
+   guidance on those fields.
+
+2. BindingDB-DERIVED FILES  --  Creative Commons Attribution
+   Applies to: data/processed/HDAC6_external_bindingdb_clean.csv,
+   data/processed/HDAC6_external_with_scaffold.csv, data/raw/pubchem_HDAC6_*.csv
+   and the external-set results derived from them.
+
+   Source: BindingDB, with records reached via PubChem BioAssay for HDAC6
+   (UniProt Q9UBN7) from non-ChEMBL sources. BindingDB's curated data are provided
+   under a Creative Commons Attribution licence on condition that BindingDB is
+   cited; published sources differ as to whether the version is 3.0 or 4.0, so
+   please check the licence shown on the BindingDB download page and cite
+   BindingDB in any reuse.
+
+3. RECEPTOR COORDINATES
+   docking/receptor/5EDU.pdb and the files prepared from it originate from RCSB PDB
+   entry 5EDU and are subject to the RCSB PDB terms of use (public domain).
+
+4. NOT REDISTRIBUTED HERE
+   The COCONUT natural-product set used for pseudo-labelling, and the DrugBAN
+   reference implementation used for benchmark comparison. Obtain both from their
+   own sources under their own terms.
+
+ATTRIBUTION REQUESTED
+   Please cite the article (see README.md and CITATION.cff) together with ChEMBL,
+   PubChem, BindingDB, RCSB PDB entry 5EDU and COCONUT.

@@ -1,0 +1,6 @@
+features built 31s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  random82_s0 D_CheMeleon+rank ep 10 val RMSE 0.863 (best 0.781 @ 8) 482s
+  random82_s0 D_CheMeleon+rank ep 20 val RMSE 0.689 (best 0.689 @ 20) 811s
+  random82_s0 D_CheMeleon+rank ep 30 val RMSE 0.708 (best 0.656 @ 26) 1213s

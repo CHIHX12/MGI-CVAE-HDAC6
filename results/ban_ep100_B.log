@@ -1,0 +1,23 @@
+features built 54s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+  random82_s0 B_GCN+rank ep 10 val RMSE 1.048 (best 0.939 @ 9) 257s
+  random82_s0 B_GCN+rank ep 20 val RMSE 1.064 (best 0.873 @ 15) 477s
+  random82_s0 B_GCN+rank ep 30 val RMSE 0.892 (best 0.842 @ 24) 689s
+  random82_s0 B_GCN+rank ep 40 val RMSE 0.951 (best 0.803 @ 34) 864s
+  random82_s0 B_GCN+rank ep 50 val RMSE 0.804 (best 0.794 @ 47) 1058s
+  random82_s0 B_GCN+rank ep 60 val RMSE 0.836 (best 0.793 @ 53) 1243s
+  random82_s0 B_GCN+rank ep 70 val RMSE 0.819 (best 0.786 @ 64) 1428s
+  random82_s0 B_GCN+rank ep 80 val RMSE 0.782 (best 0.782 @ 80) 1639s
+  random82_s0 B_GCN+rank ep 90 val RMSE 0.816 (best 0.760 @ 86) 1836s
+  random82_s0 B_GCN+rank ep 100 val RMSE 0.841 (best 0.760 @ 86) 2027s
+RESULT {'split': 'random82_s0', 'variant': 'B_GCN+rank', 'best_epoch': 86, 'R2': 0.531, 'MAE': 0.536, 'AUC_100nM_vs_10uM': 0.958, 'ext_R2': -0.581, 'ext_MAE': 0.603, 'kendall_tau': 0.577, 'pair_order_acc': np.float64(0.881), 'sel_pearson': 0.721, 'secs': 2028.336}
+  scaffold82_s0 B_GCN+rank ep 10 val RMSE 0.878 (best 0.865 @ 8) 202s
+  scaffold82_s0 B_GCN+rank ep 20 val RMSE 0.990 (best 0.810 @ 12) 420s
+  scaffold82_s0 B_GCN+rank ep 30 val RMSE 0.865 (best 0.797 @ 29) 618s
+  scaffold82_s0 B_GCN+rank ep 40 val RMSE 0.803 (best 0.758 @ 32) 819s
+  scaffold82_s0 B_GCN+rank ep 50 val RMSE 0.864 (best 0.744 @ 41) 1003s
+  scaffold82_s0 B_GCN+rank ep 60 val RMSE 0.762 (best 0.739 @ 53) 1193s
+  scaffold82_s0 B_GCN+rank ep 70 val RMSE 0.788 (best 0.710 @ 63) 1394s
+  scaffold82_s0 B_GCN+rank ep 80 val RMSE 0.745 (best 0.710 @ 63) 1582s
+  scaffold82_s0 B_GCN+rank ep 90 val RMSE 0.780 (best 0.705 @ 84) 1757s
+  scaffold82_s0 B_GCN+rank ep 100 val RMSE 0.746 (best 0.705 @ 84) 1908s
+RESULT {'split': 'scaffold82_s0', 'variant': 'B_GCN+rank', 'best_epoch': 84, 'R2': 0.406, 'MAE': 0.618, 'AUC_100nM_vs_10uM': 0.957, 'ext_R2': -0.511, 'ext_MAE': 0.605, 'kendall_tau': 0.564, 'pair_order_acc': np.float64(0.833), 'sel_pearson': 0.612, 'secs': 1909.481}

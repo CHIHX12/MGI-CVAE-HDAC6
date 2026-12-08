@@ -1,0 +1,23 @@
+features built 42s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+  random82_s0 A_GCN ep 10 val RMSE 1.032 (best 0.955 @ 7) 152s
+  random82_s0 A_GCN ep 20 val RMSE 0.905 (best 0.874 @ 19) 309s
+  random82_s0 A_GCN ep 30 val RMSE 0.843 (best 0.813 @ 29) 476s
+  random82_s0 A_GCN ep 40 val RMSE 0.918 (best 0.802 @ 34) 669s
+  random82_s0 A_GCN ep 50 val RMSE 0.801 (best 0.762 @ 47) 869s
+  random82_s0 A_GCN ep 60 val RMSE 0.836 (best 0.762 @ 47) 1044s
+  random82_s0 A_GCN ep 70 val RMSE 0.782 (best 0.753 @ 65) 1214s
+  random82_s0 A_GCN ep 80 val RMSE 0.753 (best 0.753 @ 80) 1395s
+  random82_s0 A_GCN ep 90 val RMSE 0.763 (best 0.740 @ 88) 1575s
+  random82_s0 A_GCN ep 100 val RMSE 0.784 (best 0.732 @ 96) 1784s
+RESULT {'split': 'random82_s0', 'variant': 'A_GCN', 'best_epoch': 96, 'R2': 0.488, 'MAE': 0.568, 'AUC_100nM_vs_10uM': 0.946, 'ext_R2': -0.559, 'ext_MAE': 0.624, 'kendall_tau': 0.539, 'pair_order_acc': np.float64(0.861), 'sel_pearson': 0.706, 'secs': 1785.339}
+  scaffold82_s0 A_GCN ep 10 val RMSE 0.859 (best 0.859 @ 10) 170s
+  scaffold82_s0 A_GCN ep 20 val RMSE 0.872 (best 0.797 @ 16) 315s
+  scaffold82_s0 A_GCN ep 30 val RMSE 0.821 (best 0.787 @ 29) 497s
+  scaffold82_s0 A_GCN ep 40 val RMSE 0.756 (best 0.756 @ 40) 652s
+  scaffold82_s0 A_GCN ep 50 val RMSE 0.765 (best 0.738 @ 41) 849s
+  scaffold82_s0 A_GCN ep 60 val RMSE 0.724 (best 0.724 @ 60) 1014s
+  scaffold82_s0 A_GCN ep 70 val RMSE 0.753 (best 0.712 @ 69) 1195s
+  scaffold82_s0 A_GCN ep 80 val RMSE 0.734 (best 0.712 @ 76) 1400s
+  scaffold82_s0 A_GCN ep 90 val RMSE 0.743 (best 0.709 @ 89) 1570s
+  scaffold82_s0 A_GCN ep 100 val RMSE 0.671 (best 0.671 @ 100) 1731s
+RESULT {'split': 'scaffold82_s0', 'variant': 'A_GCN', 'best_epoch': 100, 'R2': 0.425, 'MAE': 0.634, 'AUC_100nM_vs_10uM': 0.964, 'ext_R2': -0.261, 'ext_MAE': 0.544, 'kendall_tau': 0.519, 'pair_order_acc': np.float64(0.814), 'sel_pearson': 0.613, 'secs': 1732.263}

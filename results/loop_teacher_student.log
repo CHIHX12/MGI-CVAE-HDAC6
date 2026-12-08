@@ -1,0 +1,22 @@
+loop it 0 test R2 0.65 6s
+loop it 10 test R2 0.807 91s
+loop it 20 test R2 0.843 163s
+loop it 30 test R2 0.878 235s
+loop it 40 test R2 0.903 316s
+loop it 50 test R2 0.925 392s
+loop it 60 test R2 0.941 476s
+loop it 70 test R2 0.947 552s
+loop it 80 test R2 0.953 616s
+loop it 90 test R2 0.964 673s
+loop it 100 test R2 0.971 728s
+loop it 110 test R2 0.979 782s
+loop finished it 113 n_train 5087 n_test 142 test R2 0.986
+teacher {'model': 'Teacher (EJ-loop final state, 5 nets)', 'holdout_R2': 0.7266668073450977, 'holdout_MAE': 0.385913, 'ext_R2': -1.1274915371611347, 'ext_MAE': 0.7138489, 'loop_test_R2': 0.9858380468025613, 'train_R2': 0.9801163660720933}
+restored 8:2 split: 4183 train / 1046 test ; test compounds the teacher saw (moved): 904
+                                                                          model  orig_test_R2  orig_test_MAE  test_moved_R2  test_unmoved_R2  holdout_R2  ext_R2  ext_MAE
+                                          Teacher (EJ-loop final state, 5 nets)         0.979          0.110          0.977            0.990       0.727  -1.127    0.714
+                         R0 student: original 80% true labels only (no teacher)         0.659          0.433          0.626            0.957       0.686  -0.467    0.585
+                                     S1 + teacher soft labels on unlabeled pool         0.714          0.396          0.686            0.970       0.713  -0.791    0.641
+S2 + teacher soft labels on pool AND on the restored test inputs (transductive)         0.944          0.180          0.940            0.984       0.718  -0.658    0.621
+                    S3 born-again: targets 0.5*y + 0.5*teacher(train compounds)         0.677          0.419          0.646            0.961       0.693  -0.549    0.604
+                           S4 teacher soft labels ONLY (train compounds + pool)         0.746          0.375          0.721            0.974       0.712  -0.697    0.627

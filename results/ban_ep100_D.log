@@ -1,0 +1,23 @@
+features built 54s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+  random82_s0 D_CheMeleon+rank ep 10 val RMSE 0.730 (best 0.694 @ 7) 240s
+  random82_s0 D_CheMeleon+rank ep 20 val RMSE 0.679 (best 0.678 @ 13) 444s
+  random82_s0 D_CheMeleon+rank ep 30 val RMSE 0.653 (best 0.653 @ 30) 668s
+  random82_s0 D_CheMeleon+rank ep 40 val RMSE 0.674 (best 0.647 @ 34) 877s
+  random82_s0 D_CheMeleon+rank ep 50 val RMSE 0.639 (best 0.639 @ 50) 1065s
+  random82_s0 D_CheMeleon+rank ep 60 val RMSE 0.672 (best 0.638 @ 55) 1298s
+  random82_s0 D_CheMeleon+rank ep 70 val RMSE 0.642 (best 0.629 @ 63) 1495s
+  random82_s0 D_CheMeleon+rank ep 80 val RMSE 0.655 (best 0.629 @ 63) 1674s
+  random82_s0 D_CheMeleon+rank ep 90 val RMSE 0.662 (best 0.629 @ 63) 1892s
+  random82_s0 D_CheMeleon+rank ep 100 val RMSE 0.641 (best 0.629 @ 63) 2092s
+RESULT {'split': 'random82_s0', 'variant': 'D_CheMeleon+rank', 'best_epoch': 63, 'R2': 0.649, 'MAE': 0.446, 'AUC_100nM_vs_10uM': 0.977, 'ext_R2': -0.489, 'ext_MAE': 0.6, 'kendall_tau': 0.666, 'pair_order_acc': np.float64(0.907), 'sel_pearson': 0.792, 'secs': 2093.76}
+  scaffold82_s0 D_CheMeleon+rank ep 10 val RMSE 0.707 (best 0.663 @ 9) 196s
+  scaffold82_s0 D_CheMeleon+rank ep 20 val RMSE 0.646 (best 0.646 @ 20) 363s
+  scaffold82_s0 D_CheMeleon+rank ep 30 val RMSE 0.635 (best 0.630 @ 23) 543s
+  scaffold82_s0 D_CheMeleon+rank ep 40 val RMSE 0.612 (best 0.610 @ 38) 721s
+  scaffold82_s0 D_CheMeleon+rank ep 50 val RMSE 0.603 (best 0.603 @ 50) 909s
+  scaffold82_s0 D_CheMeleon+rank ep 60 val RMSE 0.617 (best 0.603 @ 50) 1113s
+  scaffold82_s0 D_CheMeleon+rank ep 70 val RMSE 0.624 (best 0.603 @ 50) 1302s
+  scaffold82_s0 D_CheMeleon+rank ep 80 val RMSE 0.615 (best 0.603 @ 76) 1528s
+  scaffold82_s0 D_CheMeleon+rank ep 90 val RMSE 0.615 (best 0.600 @ 83) 1704s
+  scaffold82_s0 D_CheMeleon+rank ep 100 val RMSE 0.607 (best 0.600 @ 83) 1859s
+RESULT {'split': 'scaffold82_s0', 'variant': 'D_CheMeleon+rank', 'best_epoch': 83, 'R2': 0.565, 'MAE': 0.517, 'AUC_100nM_vs_10uM': 0.988, 'ext_R2': -0.916, 'ext_MAE': 0.688, 'kendall_tau': 0.618, 'pair_order_acc': np.float64(0.85), 'sel_pearson': 0.704, 'secs': 1859.764}

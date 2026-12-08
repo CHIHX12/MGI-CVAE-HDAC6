@@ -1,0 +1,12 @@
+[ecfp6c] nin=2048 random82_s0 265s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=285 | train R2=0.986 | test R2=0.668 MAE=0.426 RMSE=0.601 | ext R2=-0.404 r=0.354
+[ecfp6c] nin=2048 random82_s1 204s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=235 | train R2=0.994 | test R2=0.665 MAE=0.413 RMSE=0.591 | ext R2=-0.476 r=0.312
+[ecfp6c] nin=2048 random82_s2 215s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=270 | train R2=0.985 | test R2=0.686 MAE=0.421 RMSE=0.596 | ext R2=-0.555 r=0.284
+[ecfp6c] nin=2048 random82_s3 226s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=200 | train R2=0.996 | test R2=0.703 MAE=0.401 RMSE=0.568 | ext R2=-0.427 r=0.315
+[ecfp6c] nin=2048 random82_s4 246s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=280 | train R2=0.986 | test R2=0.709 MAE=0.416 RMSE=0.579 | ext R2=-0.435 r=0.332
+[ecfp6c] nin=2048 scaffold82_s0 185s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=65 | train R2=0.979 | test R2=0.561 MAE=0.519 RMSE=0.705 | ext R2=-0.381 r=0.312
+[ecfp6c] nin=2048 scaffold82_s1 201s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=130 | train R2=0.995 | test R2=0.597 MAE=0.466 RMSE=0.640 | ext R2=-0.830 r=0.216
+[ecfp6c] nin=2048 scaffold82_s2 210s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=150 | train R2=0.996 | test R2=0.616 MAE=0.477 RMSE=0.656 | ext R2=-0.527 r=0.293
+[ecfp6c] nin=2048 scaffold82_s3 215s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=240 | train R2=0.995 | test R2=0.615 MAE=0.491 RMSE=0.691 | ext R2=-0.553 r=0.275
+[ecfp6c] nin=2048 scaffold82_s4 204s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=230 | train R2=0.996 | test R2=0.647 MAE=0.464 RMSE=0.635 | ext R2=-0.462 r=0.292
+[ecfp6c] nin=2048 temporal82 169s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=145 | train R2=0.987 | test R2=-0.009 MAE=0.742 RMSE=0.969 | ext R2=-0.625 r=0.228
+done

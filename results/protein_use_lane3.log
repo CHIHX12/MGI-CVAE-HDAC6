@@ -1,0 +1,73 @@
+### ACT=gelu MASK=1 ablate
+features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+BAN padding MASK on (v_net/q_net outputs zeroed at padding)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 10 val RMSE 0.747 (best 0.734 @ 8) 513s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 20 val RMSE 0.697 (best 0.697 @ 20) 1028s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 30 val RMSE 0.675 (best 0.672 @ 24) 1543s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 40 val RMSE 0.669 (best 0.664 @ 33) 2058s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 50 val RMSE 0.650 (best 0.650 @ 50) 2571s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 60 val RMSE 0.677 (best 0.648 @ 59) 3083s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 70 val RMSE 0.654 (best 0.640 @ 65) 3595s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 80 val RMSE 0.642 (best 0.634 @ 78) 3983s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 90 val RMSE 0.635 (best 0.634 @ 78) 4201s
+  C_CheMeleon_mask_gelu_random82_s0_c_mask_gelu ep 100 val RMSE 0.663 (best 0.633 @ 97) 4419s
+{'variant': 'C_CheMeleon+mask+gelu', 'split': 'random82_s0', 'test': 'intact', 'best_epoch': 97, 'mean_abs_change': 0.0, 'across_protein_sd': 0.5631204843521118, 'R2_HDAC6': 0.6341374516487122, 'pair_order_acc': np.float64(0.9021462349945435), 'kendall_tau': 0.6416571373277011, 'sel_pearson': 0.7644382119178772}
+{'variant': 'C_CheMeleon+mask+gelu', 'split': 'random82_s0', 'test': 'swap_cyclic', 'best_epoch': 97, 'mean_abs_change': 0.6080607175827026, 'across_protein_sd': 0.5558074116706848, 'R2_HDAC6': -0.8585491180419922, 'pair_order_acc': np.float64(0.5638413968715896), 'kendall_tau': 0.18619997933956736, 'sel_pearson': 0.11373566091060638}
+{'variant': 'C_CheMeleon+mask+gelu', 'split': 'random82_s0', 'test': 'shuffle_residues', 'best_epoch': 97, 'mean_abs_change': 0.10756972432136536, 'across_protein_sd': 0.5084496140480042, 'R2_HDAC6': 0.6080907583236694, 'pair_order_acc': np.float64(0.8955983994179701), 'kendall_tau': 0.619029884431868, 'sel_pearson': 0.7561630606651306}
+{'variant': 'C_CheMeleon+mask+gelu', 'split': 'random82_s0', 'test': 'mean_protein', 'best_epoch': 97, 'mean_abs_change': 0.5295457243919373, 'across_protein_sd': 0.32347461581230164, 'R2_HDAC6': 0.3282265067100525, 'pair_order_acc': np.float64(0.7049836304110586), 'kendall_tau': 0.3461163644195648, 'sel_pearson': 0.5065647959709167}
+{
+ "HDAC6": {
+  "len": 1215,
+  "pad_mass_frac": -1.1920928955078125e-07,
+  "profile_corr_between_compounds": 0.8302841366527046,
+  "top10_hotspots": [
+   354,
+   54,
+   1014,
+   292,
+   655,
+   245,
+   930,
+   842,
+   878,
+   750
+  ]
+ },
+ "HDAC1": {
+  "len": 482,
+  "pad_mass_frac": 0.6061773300170898,
+  "profile_corr_between_compounds": 0.7709837881544925,
+  "top10_hotspots": [
+   73,
+   427,
+   402,
+   299,
+   442,
+   74,
+   429,
+   300,
+   174,
+   447
+  ]
+ },
+ "HDAC8": {
+  "len": 377,
+  "pad_mass_frac": 0.6931041479110718,
+  "profile_corr_between_compounds": 0.7808285622895808,
+  "top10_hotspots": [
+   137,
+   139,
+   116,
+   140,
+   303,
+   168,
+   369,
+   302,
+   210,
+   138
+  ]
+ }
+}
+LANE3_DONE

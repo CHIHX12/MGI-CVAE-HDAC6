@@ -1,0 +1,40 @@
+### MODE=loio MASK=0 EPOCHS=100 TAG=_c_nomask LOIO=HDAC10
+features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 10 val RMSE 0.703 (best 0.703 @ 10) 476s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 20 val RMSE 0.658 (best 0.631 @ 15) 940s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 30 val RMSE 0.667 (best 0.604 @ 28) 1409s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 40 val RMSE 0.575 (best 0.575 @ 40) 1877s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 50 val RMSE 0.590 (best 0.566 @ 47) 2345s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 60 val RMSE 0.584 (best 0.564 @ 54) 2814s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 70 val RMSE 0.583 (best 0.560 @ 68) 3282s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 80 val RMSE 0.583 (best 0.547 @ 71) 3751s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 90 val RMSE 0.579 (best 0.547 @ 71) 4219s
+  LOIO_HDAC10_C_CheMeleon_random82_s0_c_nomask ep 100 val RMSE 0.564 (best 0.547 @ 71) 4688s
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'BAN_sequence_only', 'R2': 0.2543081045150757, 'MAE': 0.8698464632034302, 'pearson': np.float32(0.51082516), 'spearman': np.float64(0.5003034639998922), 'best_epoch': 71}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'protein_blind_mean_of_others', 'R2': 0.3639552593231201, 'MAE': 0.7938888072967529, 'pearson': np.float32(0.6252823), 'spearman': np.float64(0.6095340559482171), 'best_epoch': 71}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'nearest_sequence(HDAC6)', 'R2': -0.35204267501831055, 'MAE': 1.161360263824463, 'pearson': np.float32(0.39628193), 'spearman': np.float64(0.3947086729642595), 'best_epoch': 71}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'constant_train_mean', 'R2': -0.0400336783756321, 'MAE': 1.0578446189043726, 'pearson': nan, 'spearman': nan, 'best_epoch': 71}
+### MODE=loio MASK=1 EPOCHS=100 TAG=_c_mask LOIO=HDAC10
+features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+BAN padding MASK on (v_net/q_net outputs zeroed at padding)
+LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 10 val RMSE 0.669 (best 0.669 @ 10) 485s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 20 val RMSE 0.653 (best 0.629 @ 19) 971s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 30 val RMSE 0.646 (best 0.593 @ 27) 1431s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 40 val RMSE 0.602 (best 0.587 @ 35) 1919s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 50 val RMSE 0.585 (best 0.582 @ 47) 2408s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 60 val RMSE 0.584 (best 0.571 @ 59) 2896s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 70 val RMSE 0.588 (best 0.566 @ 66) 3385s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 80 val RMSE 0.556 (best 0.556 @ 80) 3874s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 90 val RMSE 0.568 (best 0.556 @ 80) 4362s
+  LOIO_HDAC10_C_CheMeleon_mask_random82_s0_c_mask ep 100 val RMSE 0.563 (best 0.556 @ 80) 4852s
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon+mask', 'method': 'BAN_sequence_only', 'R2': 0.12055665254592896, 'MAE': 0.9315524697303772, 'pearson': np.float32(0.48572186), 'spearman': np.float64(0.4892465453037095), 'best_epoch': 80}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon+mask', 'method': 'protein_blind_mean_of_others', 'R2': 0.24566709995269775, 'MAE': 0.8498516082763672, 'pearson': np.float32(0.59164923), 'spearman': np.float64(0.5812677436768925), 'best_epoch': 80}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon+mask', 'method': 'nearest_sequence(HDAC6)', 'R2': -0.23807787895202637, 'MAE': 1.0685409307479858, 'pearson': np.float32(0.36655396), 'spearman': np.float64(0.3659789680199185), 'best_epoch': 80}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon+mask', 'method': 'constant_train_mean', 'R2': -0.0400336783756321, 'MAE': 1.0578446189043726, 'pearson': nan, 'spearman': nan, 'best_epoch': 80}
+LANE2_DONE

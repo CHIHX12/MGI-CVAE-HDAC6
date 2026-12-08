@@ -1,0 +1,12 @@
+[ecfp6c_desc] nin=2238 random82_s0 164s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=225 | train R2=0.996 | test R2=0.662 MAE=0.420 RMSE=0.607 | ext R2=-0.650 r=0.282
+[ecfp6c_desc] nin=2238 random82_s1 202s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=240 | train R2=0.988 | test R2=0.667 MAE=0.412 RMSE=0.590 | ext R2=-0.561 r=0.259
+[ecfp6c_desc] nin=2238 random82_s2 179s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=135 | train R2=0.993 | test R2=0.690 MAE=0.410 RMSE=0.592 | ext R2=-0.984 r=0.210
+[ecfp6c_desc] nin=2238 random82_s3 237s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=295 | train R2=0.996 | test R2=0.710 MAE=0.390 RMSE=0.561 | ext R2=-0.881 r=0.237
+[ecfp6c_desc] nin=2238 random82_s4 210s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=145 | train R2=0.993 | test R2=0.707 MAE=0.406 RMSE=0.582 | ext R2=-0.737 r=0.247
+[ecfp6c_desc] nin=2238 scaffold82_s0 251s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=290 | train R2=0.996 | test R2=0.587 MAE=0.497 RMSE=0.683 | ext R2=-0.617 r=0.254
+[ecfp6c_desc] nin=2238 scaffold82_s1 199s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=120 | train R2=0.994 | test R2=0.616 MAE=0.444 RMSE=0.625 | ext R2=-0.996 r=0.203
+[ecfp6c_desc] nin=2238 scaffold82_s2 215s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=165 | train R2=0.986 | test R2=0.644 MAE=0.461 RMSE=0.632 | ext R2=-0.721 r=0.235
+[ecfp6c_desc] nin=2238 scaffold82_s3 224s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=230 | train R2=0.983 | test R2=0.631 MAE=0.484 RMSE=0.676 | ext R2=-0.732 r=0.246
+[ecfp6c_desc] nin=2238 scaffold82_s4 203s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=210 | train R2=0.995 | test R2=0.652 MAE=0.455 RMSE=0.630 | ext R2=-0.955 r=0.192
+[ecfp6c_desc] nin=2238 temporal82 199s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=200 | train R2=0.994 | test R2=0.057 MAE=0.715 RMSE=0.937 | ext R2=-1.740 r=0.148
+done

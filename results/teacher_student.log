@@ -1,0 +1,10 @@
+random82_s0 65s {'B': 0.666, 'D1_born_again': 0.663, 'D2_pool': 0.668, 'D3_both': 0.663}
+random82_s1 127s {'B': 0.675, 'D1_born_again': 0.658, 'D2_pool': 0.673, 'D3_both': 0.668}
+random82_s2 199s {'B': 0.684, 'D1_born_again': 0.674, 'D2_pool': 0.683, 'D3_both': 0.68}
+random82_s3 344s {'B': 0.695, 'D1_born_again': 0.685, 'D2_pool': 0.701, 'D3_both': 0.679}
+random82_s4 487s {'B': 0.71, 'D1_born_again': 0.695, 'D2_pool': 0.707, 'D3_both': 0.7}
+scaffold82_s0 592s {'B': 0.556, 'D1_born_again': 0.541, 'D2_pool': 0.563, 'D3_both': 0.547}
+scaffold82_s1 719s {'B': 0.594, 'D1_born_again': 0.589, 'D2_pool': 0.594, 'D3_both': 0.578}
+scaffold82_s2 817s {'B': 0.609, 'D1_born_again': 0.595, 'D2_pool': 0.61, 'D3_both': 0.592}
+scaffold82_s3 892s {'B': 0.622, 'D1_born_again': 0.595, 'D2_pool': 0.613, 'D3_both': 0.595}
+scaffold82_s4 968s {'B': 0.637, 'D1_born_again': 0.614, 'D2_pool': 0.623, 'D3_both': 0.612}

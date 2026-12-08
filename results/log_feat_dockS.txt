@@ -1,0 +1,12 @@
+[dockS] nin=284 random82_s0 121s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=10 | train R2=0.548 | test R2=0.235 MAE=0.695 RMSE=0.913 | ext R2=-0.043 r=0.417
+[dockS] nin=284 random82_s1 132s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=165 | train R2=0.963 | test R2=0.335 MAE=0.628 RMSE=0.833 | ext R2=-0.991 r=0.269
+[dockS] nin=284 random82_s2 60s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=10 | train R2=0.513 | test R2=0.349 MAE=0.656 RMSE=0.858 | ext R2=0.095 r=0.424
+[dockS] nin=284 random82_s3 68s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=145 | train R2=0.968 | test R2=0.337 MAE=0.630 RMSE=0.848 | ext R2=-0.926 r=0.287
+[dockS] nin=284 random82_s4 85s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=295 | train R2=0.964 | test R2=0.390 MAE=0.625 RMSE=0.839 | ext R2=-0.792 r=0.285
+[dockS] nin=284 scaffold82_s0 55s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=5 | train R2=0.497 | test R2=0.274 MAE=0.715 RMSE=0.906 | ext R2=0.087 r=0.439
+[dockS] nin=284 scaffold82_s1 56s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=10 | train R2=0.521 | test R2=0.291 MAE=0.653 RMSE=0.849 | ext R2=0.109 r=0.419
+[dockS] nin=284 scaffold82_s2 57s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=10 | train R2=0.533 | test R2=0.311 MAE=0.674 RMSE=0.879 | ext R2=0.034 r=0.419
+[dockS] nin=284 scaffold82_s3 84s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=295 | train R2=0.967 | test R2=0.354 MAE=0.677 RMSE=0.895 | ext R2=-0.749 r=0.299
+[dockS] nin=284 scaffold82_s4 78s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=235 | train R2=0.962 | test R2=0.324 MAE=0.676 RMSE=0.878 | ext R2=-0.940 r=0.261
+[dockS] nin=284 temporal82 78s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=235 | train R2=0.966 | test R2=0.016 MAE=0.753 RMSE=0.957 | ext R2=-0.649 r=0.273
+done

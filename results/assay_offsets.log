@@ -1,0 +1,12 @@
+<PROJECT_ROOT>/scripts/113_assay_offset_mlp.py:30: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  mu, sd = float(y[tr_par].mean()), float(y[tr_par].std()); Xt = X[pi_]; yt = torch.tensor((yy - mu) / sd, device=dev).float(); at = torch.tensor(ai_, device=dev); wt = torch.tensor(w / w.mean(), device=dev).float()
+random82_s0 48s {'B0': 0.636, 'B1': 0.652, 'B2': 0.648}
+random82_s1 98s {'B0': 0.655, 'B1': 0.658, 'B2': 0.646}
+random82_s2 147s {'B0': 0.66, 'B1': 0.656, 'B2': 0.651}
+random82_s3 193s {'B0': 0.676, 'B1': 0.673, 'B2': 0.671}
+random82_s4 238s {'B0': 0.691, 'B1': 0.681, 'B2': 0.68}
+scaffold82_s0 286s {'B0': 0.532, 'B1': 0.515, 'B2': 0.524}
+scaffold82_s1 334s {'B0': 0.557, 'B1': 0.536, 'B2': 0.537}
+scaffold82_s2 383s {'B0': 0.591, 'B1': 0.587, 'B2': 0.585}
+scaffold82_s3 431s {'B0': 0.605, 'B1': 0.573, 'B2': 0.565}
+scaffold82_s4 482s {'B0': 0.583, 'B1': 0.591, 'B2': 0.587}

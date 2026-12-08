@@ -1,0 +1,9 @@
+seed 0 done
+seed 1 done
+seed 2 done
+                                                                                                 train_R2        test_R2        train_RMSE        test_RMSE       
+                                                                                                     mean    std    mean    std       mean    std      mean    std
+scenario                                                                                                                                                          
+S0 split compounds, no augmentation                                                                 0.988  0.000   0.663  0.008      0.113  0.001     0.605  0.004
+S1 augment FIRST, then split rows (~100% of test rows have a copy of the same molecule in train)    0.990  0.000   0.982  0.001      0.102  0.002     0.139  0.004
+S2 split compounds FIRST, then augment train                                                        0.991  0.002   0.644  0.002      0.098  0.008     0.622  0.010

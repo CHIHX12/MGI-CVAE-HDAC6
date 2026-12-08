@@ -1,0 +1,23 @@
+features built 55s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+  random82_s0 C_CheMeleon ep 10 val RMSE 0.721 (best 0.666 @ 8) 245s
+  random82_s0 C_CheMeleon ep 20 val RMSE 0.668 (best 0.651 @ 17) 427s
+  random82_s0 C_CheMeleon ep 30 val RMSE 0.647 (best 0.631 @ 27) 592s
+  random82_s0 C_CheMeleon ep 40 val RMSE 0.642 (best 0.631 @ 27) 780s
+  random82_s0 C_CheMeleon ep 50 val RMSE 0.632 (best 0.620 @ 49) 961s
+  random82_s0 C_CheMeleon ep 60 val RMSE 0.632 (best 0.620 @ 49) 1143s
+  random82_s0 C_CheMeleon ep 70 val RMSE 0.619 (best 0.611 @ 63) 1321s
+  random82_s0 C_CheMeleon ep 80 val RMSE 0.643 (best 0.611 @ 63) 1503s
+  random82_s0 C_CheMeleon ep 90 val RMSE 0.644 (best 0.611 @ 63) 1679s
+  random82_s0 C_CheMeleon ep 100 val RMSE 0.627 (best 0.611 @ 63) 1863s
+RESULT {'split': 'random82_s0', 'variant': 'C_CheMeleon', 'best_epoch': 63, 'R2': 0.644, 'MAE': 0.435, 'AUC_100nM_vs_10uM': 0.955, 'ext_R2': -0.786, 'ext_MAE': 0.681, 'kendall_tau': 0.649, 'pair_order_acc': np.float64(0.897), 'sel_pearson': 0.775, 'secs': 1864.278}
+  scaffold82_s0 C_CheMeleon ep 10 val RMSE 0.714 (best 0.672 @ 8) 171s
+  scaffold82_s0 C_CheMeleon ep 20 val RMSE 0.646 (best 0.640 @ 15) 366s
+  scaffold82_s0 C_CheMeleon ep 30 val RMSE 0.620 (best 0.611 @ 29) 556s
+  scaffold82_s0 C_CheMeleon ep 40 val RMSE 0.596 (best 0.596 @ 40) 724s
+  scaffold82_s0 C_CheMeleon ep 50 val RMSE 0.598 (best 0.586 @ 45) 931s
+  scaffold82_s0 C_CheMeleon ep 60 val RMSE 0.592 (best 0.578 @ 57) 1131s
+  scaffold82_s0 C_CheMeleon ep 70 val RMSE 0.596 (best 0.578 @ 57) 1308s
+  scaffold82_s0 C_CheMeleon ep 80 val RMSE 0.579 (best 0.578 @ 77) 1466s
+  scaffold82_s0 C_CheMeleon ep 90 val RMSE 0.587 (best 0.578 @ 77) 1626s
+  scaffold82_s0 C_CheMeleon ep 100 val RMSE 0.575 (best 0.571 @ 95) 1795s
+RESULT {'split': 'scaffold82_s0', 'variant': 'C_CheMeleon', 'best_epoch': 95, 'R2': 0.569, 'MAE': 0.525, 'AUC_100nM_vs_10uM': 0.989, 'ext_R2': -1.092, 'ext_MAE': 0.719, 'kendall_tau': 0.623, 'pair_order_acc': np.float64(0.86), 'sel_pearson': 0.728, 'secs': 1796.311}

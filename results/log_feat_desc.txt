@@ -1,0 +1,12 @@
+[desc] nin=190 random82_s0 172s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=190 | train R2=0.930 | test R2=0.585 MAE=0.484 RMSE=0.673 | ext R2=-0.876 r=0.258
+[desc] nin=190 random82_s1 169s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=230 | train R2=0.954 | test R2=0.571 MAE=0.476 RMSE=0.669 | ext R2=-0.624 r=0.341
+[desc] nin=190 random82_s2 152s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=135 | train R2=0.910 | test R2=0.646 MAE=0.446 RMSE=0.633 | ext R2=-0.962 r=0.283
+[desc] nin=190 random82_s3 162s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=180 | train R2=0.925 | test R2=0.643 MAE=0.449 RMSE=0.623 | ext R2=-1.020 r=0.282
+[desc] nin=190 random82_s4 160s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=75 | train R2=0.878 | test R2=0.651 MAE=0.460 RMSE=0.635 | ext R2=-1.094 r=0.274
+[desc] nin=190 scaffold82_s0 162s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=75 | train R2=0.876 | test R2=0.481 MAE=0.576 RMSE=0.766 | ext R2=-0.781 r=0.285
+[desc] nin=190 scaffold82_s1 152s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=55 | train R2=0.860 | test R2=0.479 MAE=0.541 RMSE=0.728 | ext R2=-0.797 r=0.293
+[desc] nin=190 scaffold82_s2 162s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=75 | train R2=0.881 | test R2=0.542 MAE=0.536 RMSE=0.717 | ext R2=-0.864 r=0.313
+[desc] nin=190 scaffold82_s3 167s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=110 | train R2=0.875 | test R2=0.573 MAE=0.534 RMSE=0.728 | ext R2=-1.010 r=0.230
+[desc] nin=190 scaffold82_s4 159s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=70 | train R2=0.872 | test R2=0.532 MAE=0.540 RMSE=0.731 | ext R2=-1.206 r=0.238
+[desc] nin=190 temporal82 197s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=225 | train R2=0.933 | test R2=0.087 MAE=0.691 RMSE=0.922 | ext R2=-0.753 r=0.267
+done

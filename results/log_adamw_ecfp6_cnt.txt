@@ -1,0 +1,14 @@
+AdamW-ecfp6_cnt random82_s0 194s | train R2(Ens5)=0.871 | test R2: members(mean)=0.489 Ens5=0.491 MAE=0.559 RMSE=0.745
+AdamW-ecfp6_cnt random82_s1 191s | train R2(Ens5)=0.873 | test R2: members(mean)=0.453 Ens5=0.454 MAE=0.561 RMSE=0.755
+AdamW-ecfp6_cnt random82_s2 193s | train R2(Ens5)=0.871 | test R2: members(mean)=0.503 Ens5=0.504 MAE=0.547 RMSE=0.749
+AdamW-ecfp6_cnt random82_s3 192s | train R2(Ens5)=0.873 | test R2: members(mean)=0.490 Ens5=0.491 MAE=0.567 RMSE=0.743
+AdamW-ecfp6_cnt random82_s4 192s | train R2(Ens5)=0.870 | test R2: members(mean)=0.529 Ens5=0.531 MAE=0.551 RMSE=0.736
+AdamW-ecfp6_cnt scaffold82_s0 193s | train R2(Ens5)=0.878 | test R2: members(mean)=0.305 Ens5=0.307 MAE=0.668 RMSE=0.885
+AdamW-ecfp6_cnt scaffold82_s1 193s | train R2(Ens5)=0.873 | test R2: members(mean)=0.252 Ens5=0.254 MAE=0.669 RMSE=0.871
+AdamW-ecfp6_cnt scaffold82_s2 192s | train R2(Ens5)=0.872 | test R2: members(mean)=0.330 Ens5=0.332 MAE=0.655 RMSE=0.865
+AdamW-ecfp6_cnt scaffold82_s3 192s | train R2(Ens5)=0.873 | test R2: members(mean)=0.333 Ens5=0.335 MAE=0.674 RMSE=0.908
+AdamW-ecfp6_cnt scaffold82_s4 191s | train R2(Ens5)=0.873 | test R2: members(mean)=0.292 Ens5=0.294 MAE=0.690 RMSE=0.897
+AdamW-ecfp6_cnt temporal82 205s | train R2(Ens5)=0.883 | test R2: members(mean)=-0.614 Ens5=-0.610 MAE=0.958 RMSE=1.224
+AdamW-ecfp6_cnt random82_s0 SHUFFLED 194s | train R2(Ens5)=0.477 | test R2: members(mean)=-0.637 Ens5=-0.634 MAE=1.061 RMSE=1.335
+AdamW-ecfp6_cnt scaffold82_s0 SHUFFLED 190s | train R2(Ens5)=0.474 | test R2: members(mean)=-1.037 Ens5=-1.034 MAE=1.202 RMSE=1.517
+done

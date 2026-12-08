@@ -1,0 +1,12 @@
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 random82_s0 128s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=70 | train R2=0.997 | test R2=0.686 MAE=0.417 RMSE=0.585 | ext R2=-0.420 r=0.332
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 random82_s1 181s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=135 | train R2=0.998 | test R2=0.679 MAE=0.409 RMSE=0.579 | ext R2=-0.455 r=0.320
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 random82_s2 168s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=165 | train R2=0.998 | test R2=0.703 MAE=0.407 RMSE=0.580 | ext R2=-0.606 r=0.280
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 random82_s3 154s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=120 | train R2=0.998 | test R2=0.711 MAE=0.398 RMSE=0.560 | ext R2=-0.662 r=0.291
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 random82_s4 152s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=105 | train R2=0.998 | test R2=0.722 MAE=0.409 RMSE=0.566 | ext R2=-0.622 r=0.310
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 scaffold82_s0 124s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=45 | train R2=0.996 | test R2=0.602 MAE=0.494 RMSE=0.671 | ext R2=-0.686 r=0.279
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 scaffold82_s1 107s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=115 | train R2=0.998 | test R2=0.622 MAE=0.451 RMSE=0.620 | ext R2=-0.849 r=0.266
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 scaffold82_s2 116s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=170 | train R2=0.998 | test R2=0.638 MAE=0.465 RMSE=0.637 | ext R2=-0.483 r=0.283
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 scaffold82_s3 117s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=170 | train R2=0.998 | test R2=0.645 MAE=0.474 RMSE=0.663 | ext R2=-0.520 r=0.316
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 scaffold82_s4 103s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=95 | train R2=0.998 | test R2=0.610 MAE=0.477 RMSE=0.667 | ext R2=-0.644 r=0.291
+[ecfp6c_fcfp4c_ap_tt_maccs_avalon_erg_desc_dockS] nin=10172 temporal82 79s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=55 | train R2=0.997 | test R2=0.124 MAE=0.700 RMSE=0.903 | ext R2=-0.633 r=0.268
+done

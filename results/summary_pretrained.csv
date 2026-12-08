@@ -1,0 +1,37 @@
+model,split,subset,n,R2,MAE,Pearson,dR2 vs ECFP6-MLP,wins,p
+Chemprop dmpnn,random,test,5,0.647,0.452,0.806,-0.040,0/5,0.005
+Chemprop dmpnn,random,ext,5,-0.11,0.511,0.487,+0.350,5/5,0.002
+Chemprop dmpnn,scaffold,test,5,0.561,0.522,0.755,-0.045,0/5,0.006
+Chemprop dmpnn,scaffold,ext,5,-0.029,0.483,0.481,+0.512,5/5,0.0
+Chemprop chemeleon,random,test,5,0.713,0.398,0.845,+0.026,5/5,0.001
+Chemprop chemeleon,random,ext,5,-0.626,0.618,0.399,-0.167,1/5,0.128
+Chemprop chemeleon,scaffold,test,5,0.638,0.469,0.802,+0.032,5/5,0.048
+Chemprop chemeleon,scaffold,ext,5,-0.389,0.566,0.423,+0.152,5/5,0.007
+MiniMol+MLP,random,test,5,0.691,0.404,0.836,+0.004,4/5,0.154
+MiniMol+MLP,random,ext,5,-1.179,0.705,0.238,-0.720,0/5,0.003
+MiniMol+MLP,scaffold,test,5,0.616,0.473,0.79,+0.010,4/5,0.552
+MiniMol+MLP,scaffold,ext,5,-1.34,0.718,0.237,-0.798,0/5,0.0
+TabPFN_v2 [desc],random,test,5,0.661,0.436,0.814,-0.026,0/5,0.003
+TabPFN_v2 [desc],random,ext,5,-0.911,0.678,0.252,-0.452,0/5,0.007
+TabPFN_v2 [desc],scaffold,test,5,0.579,0.507,0.765,-0.027,1/5,0.171
+TabPFN_v2 [desc],scaffold,ext,5,-0.856,0.671,0.253,-0.315,0/5,0.001
+TabPFN_v2 [desc+minimol],random,test,5,0.647,0.449,0.809,-0.039,0/5,0.004
+TabPFN_v2 [desc+minimol],random,ext,5,-0.422,0.59,0.33,+0.037,3/5,0.616
+TabPFN_v2 [desc+minimol],scaffold,test,5,0.567,0.519,0.762,-0.039,0/5,0.051
+TabPFN_v2 [desc+minimol],scaffold,ext,5,-0.419,0.589,0.322,+0.122,5/5,0.01
+TabPFN_v2 [minimol],random,test,5,0.632,0.46,0.799,-0.055,0/5,0.001
+TabPFN_v2 [minimol],random,ext,5,-0.315,0.557,0.328,+0.145,4/5,0.056
+TabPFN_v2 [minimol],scaffold,test,5,0.55,0.53,0.748,-0.055,1/5,0.059
+TabPFN_v2 [minimol],scaffold,ext,5,-0.295,0.552,0.324,+0.247,5/5,0.011
+TabPFN_v2.5 [desc],random,test,5,0.68,0.416,0.825,-0.006,1/5,0.101
+TabPFN_v2.5 [desc],random,ext,5,-0.692,0.631,0.256,-0.233,0/5,0.05
+TabPFN_v2.5 [desc],scaffold,test,5,0.596,0.491,0.775,-0.010,3/5,0.607
+TabPFN_v2.5 [desc],scaffold,ext,5,-0.651,0.624,0.261,-0.110,1/5,0.122
+TabPFN_v2.5 [desc+minimol],random,test,5,0.697,0.407,0.836,+0.011,4/5,0.093
+TabPFN_v2.5 [desc+minimol],random,ext,5,-0.684,0.628,0.295,-0.225,1/5,0.089
+TabPFN_v2.5 [desc+minimol],scaffold,test,5,0.616,0.48,0.788,+0.011,4/5,0.537
+TabPFN_v2.5 [desc+minimol],scaffold,ext,5,-0.664,0.622,0.292,-0.123,0/5,0.003
+TabPFN_v2.5 [minimol],random,test,5,0.682,0.419,0.827,-0.005,2/5,0.412
+TabPFN_v2.5 [minimol],random,ext,5,-0.501,0.592,0.318,-0.041,2/5,0.599
+TabPFN_v2.5 [minimol],scaffold,test,5,0.598,0.497,0.776,-0.008,2/5,0.684
+TabPFN_v2.5 [minimol],scaffold,ext,5,-0.487,0.59,0.311,+0.054,4/5,0.139

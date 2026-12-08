@@ -1,0 +1,27 @@
+features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  random82_s0 D_CheMeleon+rank ep 10 val RMSE 0.848 (best 0.782 @ 9) 789s
+  random82_s0 D_CheMeleon+rank ep 20 val RMSE 0.730 (best 0.707 @ 19) 1558s
+  random82_s0 D_CheMeleon+rank ep 30 val RMSE 0.712 (best 0.664 @ 26) 2326s
+  random82_s0 D_CheMeleon+rank ep 40 val RMSE 0.689 (best 0.646 @ 37) 3093s
+  random82_s0 D_CheMeleon+rank ep 50 val RMSE 0.668 (best 0.642 @ 44) 3864s
+  random82_s0 D_CheMeleon+rank ep 60 val RMSE 0.728 (best 0.625 @ 53) 4633s
+  random82_s0 D_CheMeleon+rank ep 70 val RMSE 0.680 (best 0.625 @ 53) 5395s
+  random82_s0 D_CheMeleon+rank ep 80 val RMSE 0.655 (best 0.617 @ 79) 6165s
+  random82_s0 D_CheMeleon+rank ep 90 val RMSE 0.671 (best 0.617 @ 79) 6865s
+  random82_s0 D_CheMeleon+rank ep 100 val RMSE 0.620 (best 0.617 @ 79) 7559s
+RESULT {'split': 'random82_s0', 'variant': 'D_CheMeleon+rank', 'best_epoch': 79, 'R2': 0.659, 'MAE': 0.44, 'AUC_100nM_vs_10uM': 0.97, 'ext_R2': -0.519, 'ext_MAE': 0.608, 'kendall_tau': 0.652, 'pair_order_acc': np.float64(0.9), 'sel_pearson': 0.78, 'secs': 7563.81}
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  scaffold82_s0 D_CheMeleon+rank ep 10 val RMSE 0.746 (best 0.732 @ 7) 693s
+  scaffold82_s0 D_CheMeleon+rank ep 20 val RMSE 0.691 (best 0.684 @ 18) 1426s
+  scaffold82_s0 D_CheMeleon+rank ep 30 val RMSE 0.664 (best 0.634 @ 26) 2172s
+  scaffold82_s0 D_CheMeleon+rank ep 40 val RMSE 0.657 (best 0.624 @ 31) 2770s
+  scaffold82_s0 D_CheMeleon+rank ep 50 val RMSE 0.641 (best 0.609 @ 47) 3393s
+  scaffold82_s0 D_CheMeleon+rank ep 60 val RMSE 0.627 (best 0.609 @ 47) 4020s
+  scaffold82_s0 D_CheMeleon+rank ep 70 val RMSE 0.629 (best 0.609 @ 47) 4650s
+  scaffold82_s0 D_CheMeleon+rank ep 80 val RMSE 0.632 (best 0.599 @ 77) 5281s
+  scaffold82_s0 D_CheMeleon+rank ep 90 val RMSE 0.636 (best 0.599 @ 77) 5906s
+  scaffold82_s0 D_CheMeleon+rank ep 100 val RMSE 0.641 (best 0.581 @ 94) 6531s
+RESULT {'split': 'scaffold82_s0', 'variant': 'D_CheMeleon+rank', 'best_epoch': 94, 'R2': 0.592, 'MAE': 0.506, 'AUC_100nM_vs_10uM': 0.975, 'ext_R2': -0.891, 'ext_MAE': 0.666, 'kendall_tau': 0.6, 'pair_order_acc': np.float64(0.863), 'sel_pearson': 0.722, 'secs': 6535.0}

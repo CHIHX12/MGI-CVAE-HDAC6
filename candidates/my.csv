@@ -1,0 +1,7 @@
+name,smiles
+New Molecule 1,CC(C)(Nc1ncc(C(=O)SO)cc1F)c1ccccc1
+New Molecule 2,CN1CCc2c(n(Cc3ccc(C(=O)NN)cc3)c3ccccc23)C1
+New Molecule 1 (SMILES as written in thesis; radical),CC(C)(Nc1ncc(C(=O)S[O])cc1F)c1ccccc1
+New Molecule 2 (SMILES as written in thesis; radical),CN1CCc2c(n(Cc3ccc(C(=O)[N][N])cc3)c3ccccc23)C1
+Parent of NM1 - ACY-738 analogue hydroxamate (hypothetical),CC(C)(Nc1ncc(C(=O)NO)cc1F)c1ccccc1
+Parent of NM2 - Tubastatin A,CN1CCc2c(n(Cc3ccc(C(=O)NO)cc3)c3ccccc23)C1

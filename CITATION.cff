@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+title: >-
+  MGI-CVAE: interaction-aware generative design of putative
+  CNS-penetrant HDAC6 inhibitors
+message: >-
+  If you use this software or data, please cite both the article
+  (preferred-citation) and this repository.
+type: software
+authors:
+  - given-names: Chih-Yang
+    family-names: Cheng
+    affiliation: Department of Chemistry, National Chung Hsing University, Taichung, Taiwan
+  - given-names: Wen-Hsin
+    family-names: Chen
+    affiliation: Department of Chemistry, National Chung Hsing University, Taichung, Taiwan
+  - given-names: Yi-Huan
+    family-names: Wu
+    affiliation: Department of Chemistry, R.O.C. Military Academy, Kaohsiung, Taiwan
+  - given-names: Feng-Yin
+    family-names: Li
+    affiliation: Department of Chemistry, National Chung Hsing University, Taichung, Taiwan
+license: MIT
+license-url: https://github.com/CHIHX12/MGI-CVAE-HDAC6/blob/main/LICENSE
+repository-code: https://github.com/CHIHX12/MGI-CVAE-HDAC6
+keywords:
+  - HDAC6
+  - blood-brain barrier
+  - zinc-binding group
+  - conditional variational autoencoder
+  - molecular docking
+  - QSAR validation
+  - data leakage
+abstract: >-
+  Code, curated data, trained predictors and docked poses for an
+  interaction-aware conditional variational autoencoder (MGI-CVAE) that
+  combines 2D chemical topology with docking-derived 3D interaction
+  fingerprints, followed by a physics-guided, post-generation substitution
+  of the zinc-binding group restricted to nitrogen, oxygen and sulfur
+  permutations on the basis of HSAB theory. Includes the
+  leakage-controlled evaluation protocol and the negative results reported
+  alongside it. Note that the data files are not MIT licensed; see
+  LICENSE-DATA.
+preferred-citation:
+  type: article
+  title: >-
+    Interaction-Aware Deep Generative Design with Physics-Guided
+    Zinc-Binding-Group Substitution for Putative CNS-Penetrant HDAC6
+    Inhibitors
+  authors:
+    - given-names: Chih-Yang
+      family-names: Cheng
+    - given-names: Wen-Hsin
+      family-names: Chen
+    - given-names: Yi-Huan
+      family-names: Wu
+    - given-names: Feng-Yin
+      family-names: Li
+  # TODO before publishing the release: fill in journal, year, volume, pages and DOI
+  journal: FILL_IN_JOURNAL_NAME
+  year: 2026
+  doi: FILL_IN_ARTICLE_DOI

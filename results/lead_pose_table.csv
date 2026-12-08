@@ -1,0 +1,80 @@
+ligand,label,rank,vina,zn_dist,zn_atom
+NM1,New Molecule 1 (thio-based),1,-7.42,7.36,N
+NM1,New Molecule 1 (thio-based),2,-7.4,6.98,N
+NM1,New Molecule 1 (thio-based),3,-7.35,6.85,N
+NM1,New Molecule 1 (thio-based),4,-7.15,7.91,N
+NM1,New Molecule 1 (thio-based),5,-7.07,9.01,N
+NM1,New Molecule 1 (thio-based),6,-6.91,9.38,N
+NM1,New Molecule 1 (thio-based),7,-6.8,9.65,N
+NM1,New Molecule 1 (thio-based),8,-6.6,2.59,O
+NM1,New Molecule 1 (thio-based),9,-6.48,7.95,N
+NM1,New Molecule 1 (thio-based),10,-6.47,8.19,N
+NM1,New Molecule 1 (thio-based),11,-6.37,8.45,N
+NM1,New Molecule 1 (thio-based),12,-6.3,7.07,N
+NM1,New Molecule 1 (thio-based),13,-6.3,8.7,N
+NM1,New Molecule 1 (thio-based),14,-6.26,10.03,N
+NM1,New Molecule 1 (thio-based),15,-6.24,2.59,O
+NM1,New Molecule 1 (thio-based),16,-6.13,10.24,N
+NM1,New Molecule 1 (thio-based),17,-6.04,11.2,N
+NM1,New Molecule 1 (thio-based),18,-6.03,12.22,N
+NM1,New Molecule 1 (thio-based),19,-5.96,9.69,N
+NM1,New Molecule 1 (thio-based),20,-5.74,8.88,N
+NM2,New Molecule 2 (hydrazide),1,-9.72,2.65,O
+NM2,New Molecule 2 (hydrazide),2,-9.58,2.21,O
+NM2,New Molecule 2 (hydrazide),3,-9.43,2.44,N
+NM2,New Molecule 2 (hydrazide),4,-9.21,2.38,O
+NM2,New Molecule 2 (hydrazide),5,-9.15,2.78,O
+NM2,New Molecule 2 (hydrazide),6,-9.1,3.47,O
+NM2,New Molecule 2 (hydrazide),7,-8.77,3.11,O
+NM2,New Molecule 2 (hydrazide),8,-8.71,2.5,N
+NM2,New Molecule 2 (hydrazide),9,-8.58,3.35,O
+NM2,New Molecule 2 (hydrazide),10,-8.09,3.54,O
+NM2,New Molecule 2 (hydrazide),11,-7.9,3.47,O
+NM2,New Molecule 2 (hydrazide),12,-7.8,2.66,N
+NM2,New Molecule 2 (hydrazide),13,-7.64,8.6,N
+NM2,New Molecule 2 (hydrazide),14,-7.6,7.99,N
+NM2,New Molecule 2 (hydrazide),15,-7.39,3.65,N
+NM2,New Molecule 2 (hydrazide),16,-7.36,10.63,N
+NM2,New Molecule 2 (hydrazide),17,-7.09,8.7,N
+NM2,New Molecule 2 (hydrazide),18,-7.03,8.06,N
+NM2,New Molecule 2 (hydrazide),19,-6.81,9.16,N
+NM1p,Hydroxamate parent of NM 1,1,-8.08,2.51,O
+NM1p,Hydroxamate parent of NM 1,2,-7.79,2.43,O
+NM1p,Hydroxamate parent of NM 1,3,-7.64,7.1,N
+NM1p,Hydroxamate parent of NM 1,4,-7.43,7.3,N
+NM1p,Hydroxamate parent of NM 1,5,-7.43,8.35,N
+NM1p,Hydroxamate parent of NM 1,6,-7.23,6.99,N
+NM1p,Hydroxamate parent of NM 1,7,-7.21,9.01,N
+NM1p,Hydroxamate parent of NM 1,8,-7.17,3.41,O
+NM1p,Hydroxamate parent of NM 1,9,-7.13,7.22,N
+NM1p,Hydroxamate parent of NM 1,10,-7.04,9.42,N
+NM1p,Hydroxamate parent of NM 1,11,-6.88,2.51,O
+NM1p,Hydroxamate parent of NM 1,12,-6.78,2.58,O
+NM1p,Hydroxamate parent of NM 1,13,-6.72,9.94,N
+NM1p,Hydroxamate parent of NM 1,14,-6.6,5.01,N
+NM1p,Hydroxamate parent of NM 1,15,-6.59,3.6,O
+NM1p,Hydroxamate parent of NM 1,16,-6.57,8.38,N
+NM1p,Hydroxamate parent of NM 1,17,-6.55,9.93,N
+NM1p,Hydroxamate parent of NM 1,18,-6.5,8.18,N
+NM1p,Hydroxamate parent of NM 1,19,-6.43,3.7,O
+NM1p,Hydroxamate parent of NM 1,20,-6.28,6.8,N
+TubA,Tubastatin A (parent of NM 2),1,-9.81,2.62,O
+TubA,Tubastatin A (parent of NM 2),2,-9.73,2.21,O
+TubA,Tubastatin A (parent of NM 2),3,-9.43,2.36,O
+TubA,Tubastatin A (parent of NM 2),4,-9.42,3.44,O
+TubA,Tubastatin A (parent of NM 2),5,-9.36,3.03,O
+TubA,Tubastatin A (parent of NM 2),6,-9.02,3.52,O
+TubA,Tubastatin A (parent of NM 2),7,-8.93,3.39,O
+TubA,Tubastatin A (parent of NM 2),8,-8.89,2.99,O
+TubA,Tubastatin A (parent of NM 2),9,-8.88,3.53,O
+TubA,Tubastatin A (parent of NM 2),10,-8.31,3.49,O
+TubA,Tubastatin A (parent of NM 2),11,-8.21,3.05,O
+TubA,Tubastatin A (parent of NM 2),12,-8.13,3.57,O
+TubA,Tubastatin A (parent of NM 2),13,-8.09,3.45,O
+TubA,Tubastatin A (parent of NM 2),14,-7.73,8.57,N
+TubA,Tubastatin A (parent of NM 2),15,-7.59,3.85,O
+TubA,Tubastatin A (parent of NM 2),16,-7.57,7.78,N
+TubA,Tubastatin A (parent of NM 2),17,-7.47,10.57,N
+TubA,Tubastatin A (parent of NM 2),18,-7.18,8.21,N
+TubA,Tubastatin A (parent of NM 2),19,-7.05,3.3,O
+TubA,Tubastatin A (parent of NM 2),20,-7.01,8.73,N

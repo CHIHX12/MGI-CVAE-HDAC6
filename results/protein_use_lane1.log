@@ -1,0 +1,219 @@
+### MODE=ablate MASK=1 EPOCHS=1 TAG=_smoke
+features built 13s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+BAN padding MASK on (v_net/q_net outputs zeroed at padding)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'intact', 'best_epoch': 1, 'mean_abs_change': 0.0, 'across_protein_sd': 0.4879264831542969, 'R2_HDAC6': 0.1225540041923523, 'pair_order_acc': np.float64(0.7657329938159331), 'kendall_tau': 0.39360149547298207, 'sel_pearson': 0.4041154384613037}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'swap_cyclic', 'best_epoch': 1, 'mean_abs_change': 0.44584235548973083, 'across_protein_sd': 0.4572731852531433, 'R2_HDAC6': -0.6758249998092651, 'pair_order_acc': np.float64(0.5220080029101491), 'kendall_tau': 0.09716800458276648, 'sel_pearson': 0.02577626332640648}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'shuffle_residues', 'best_epoch': 1, 'mean_abs_change': 0.062372054904699326, 'across_protein_sd': 0.4477173388004303, 'R2_HDAC6': 0.16475248336791992, 'pair_order_acc': np.float64(0.7540923972353583), 'kendall_tau': 0.38194528730302524, 'sel_pearson': 0.3875633478164673}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'mean_protein', 'best_epoch': 1, 'mean_abs_change': 0.504255473613739, 'across_protein_sd': 0.2196684032678604, 'R2_HDAC6': -1.5927696228027344, 'pair_order_acc': np.float64(0.4645325572935613), 'kendall_tau': -0.04711789924150105, 'sel_pearson': -0.03556731343269348}
+{
+ "HDAC6": {
+  "len": 1215,
+  "pad_mass_frac": -1.1920928955078125e-07,
+  "profile_corr_between_compounds": 0.967472049146107,
+  "top10_hotspots": [
+   11,
+   10,
+   295,
+   294,
+   9,
+   823,
+   156,
+   4,
+   500,
+   230
+  ]
+ },
+ "HDAC1": {
+  "len": 482,
+  "pad_mass_frac": 0.5984548330307007,
+  "profile_corr_between_compounds": 0.9661060748962594,
+  "top10_hotspots": [
+   316,
+   351,
+   313,
+   461,
+   114,
+   190,
+   462,
+   62,
+   357,
+   189
+  ]
+ },
+ "HDAC8": {
+  "len": 377,
+  "pad_mass_frac": 0.6855363845825195,
+  "profile_corr_between_compounds": 0.9624049513410903,
+  "top10_hotspots": [
+   316,
+   335,
+   72,
+   338,
+   326,
+   298,
+   71,
+   319,
+   375,
+   334
+  ]
+ }
+}
+### MODE=loio MASK=0 EPOCHS=1 TAG=_smoke LOIO=HDAC10
+features built 13s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+LOIO HDAC10: eval compounds 383, training compounds 10061 (removed 309)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'BAN_sequence_only', 'R2': -0.10530602931976318, 'MAE': 1.0447564125061035, 'pearson': np.float32(0.12182378), 'spearman': np.float64(0.161238863598679), 'best_epoch': 1}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'protein_blind_mean_of_others', 'R2': 0.06127387285232544, 'MAE': 0.9833002686500549, 'pearson': np.float32(0.25995785), 'spearman': np.float64(0.2843945175081162), 'best_epoch': 1}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'nearest_sequence(HDAC6)', 'R2': -0.05366706848144531, 'MAE': 1.0369986295700073, 'pearson': np.float32(0.15170878), 'spearman': np.float64(0.19252465064395924), 'best_epoch': 1}
+{'heldout': 'HDAC10', 'n': 383, 'variant': 'C_CheMeleon', 'method': 'constant_train_mean', 'R2': -0.0400336783756321, 'MAE': 1.0578446189043726, 'pearson': nan, 'spearman': nan, 'best_epoch': 1}
+### MODE=ablate MASK=0 EPOCHS=100 TAG=_c_nomask
+features built 13s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  C_CheMeleon_random82_s0_c_nomask ep 10 val RMSE 0.846 (best 0.782 @ 7) 462s
+  C_CheMeleon_random82_s0_c_nomask ep 20 val RMSE 0.715 (best 0.688 @ 15) 921s
+  C_CheMeleon_random82_s0_c_nomask ep 30 val RMSE 0.688 (best 0.677 @ 26) 1376s
+  C_CheMeleon_random82_s0_c_nomask ep 40 val RMSE 0.659 (best 0.659 @ 40) 1833s
+  C_CheMeleon_random82_s0_c_nomask ep 50 val RMSE 0.673 (best 0.643 @ 41) 2289s
+  C_CheMeleon_random82_s0_c_nomask ep 60 val RMSE 0.697 (best 0.643 @ 41) 2743s
+  C_CheMeleon_random82_s0_c_nomask ep 70 val RMSE 0.639 (best 0.629 @ 68) 3204s
+  C_CheMeleon_random82_s0_c_nomask ep 80 val RMSE 0.642 (best 0.628 @ 73) 3662s
+  C_CheMeleon_random82_s0_c_nomask ep 90 val RMSE 0.652 (best 0.613 @ 83) 4117s
+  C_CheMeleon_random82_s0_c_nomask ep 100 val RMSE 0.620 (best 0.613 @ 83) 4612s
+{'variant': 'C_CheMeleon', 'split': 'random82_s0', 'test': 'intact', 'best_epoch': 83, 'mean_abs_change': 0.0, 'across_protein_sd': 0.5545448660850525, 'R2_HDAC6': 0.6227753162384033, 'pair_order_acc': np.float64(0.8919607129865406), 'kendall_tau': 0.6132021297489542, 'sel_pearson': 0.7671613693237305}
+{'variant': 'C_CheMeleon', 'split': 'random82_s0', 'test': 'swap_cyclic', 'best_epoch': 83, 'mean_abs_change': 0.6535309553146362, 'across_protein_sd': 0.5545448660850525, 'R2_HDAC6': -1.7468211650848389, 'pair_order_acc': np.float64(0.4412513641324118), 'kendall_tau': -0.0746680990033053, 'sel_pearson': -0.04090142995119095}
+{'variant': 'C_CheMeleon', 'split': 'random82_s0', 'test': 'shuffle_residues', 'best_epoch': 83, 'mean_abs_change': 0.07213909178972244, 'across_protein_sd': 0.5292866826057434, 'R2_HDAC6': 0.6001379489898682, 'pair_order_acc': np.float64(0.8857766460531102), 'kendall_tau': 0.58641679755668, 'sel_pearson': 0.752813458442688}
+<PROJECT_ROOT>/scripts/110_protein_use_tests.py:112: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  if ok.sum() > 20: sel.append(pearsonr(Yte[ok, P6] - Yte[ok, t], Pt[ok, P6] - Pt[ok, t])[0])
+<PROJECT_ROOT>/scripts/110_protein_use_tests.py:113: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean(taus)), ok_k / max(ok_n, 1), float(np.mean(sel))
+{'variant': 'C_CheMeleon', 'split': 'random82_s0', 'test': 'mean_protein', 'best_epoch': 83, 'mean_abs_change': 0.6363980770111084, 'across_protein_sd': 2.829425227446336e-07, 'R2_HDAC6': -0.2797706127166748, 'pair_order_acc': np.float64(0.0), 'kendall_tau': nan, 'sel_pearson': nan}
+{
+ "HDAC6": {
+  "len": 1215,
+  "pad_mass_frac": 0.0,
+  "profile_corr_between_compounds": 0.9976303289328373,
+  "top10_hotspots": [
+   1014,
+   1015,
+   376,
+   354,
+   54,
+   375,
+   257,
+   878,
+   259,
+   298
+  ]
+ },
+ "HDAC1": {
+  "len": 482,
+  "pad_mass_frac": 0.6016418933868408,
+  "profile_corr_between_compounds": 0.9976023221083092,
+  "top10_hotspots": [
+   301,
+   300,
+   217,
+   219,
+   115,
+   116,
+   207,
+   299,
+   378,
+   137
+  ]
+ },
+ "HDAC8": {
+  "len": 377,
+  "pad_mass_frac": 0.687058687210083,
+  "profile_corr_between_compounds": 0.9976446613446751,
+  "top10_hotspots": [
+   302,
+   303,
+   304,
+   210,
+   206,
+   220,
+   116,
+   139,
+   117,
+   305
+  ]
+ }
+}
+### MODE=ablate MASK=1 EPOCHS=100 TAG=_c_mask
+features built 12s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+BAN padding MASK on (v_net/q_net outputs zeroed at padding)
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  C_CheMeleon_mask_random82_s0_c_mask ep 10 val RMSE 0.754 (best 0.733 @ 9) 514s
+  C_CheMeleon_mask_random82_s0_c_mask ep 20 val RMSE 0.666 (best 0.666 @ 19) 1026s
+  C_CheMeleon_mask_random82_s0_c_mask ep 30 val RMSE 0.646 (best 0.646 @ 30) 1539s
+  C_CheMeleon_mask_random82_s0_c_mask ep 40 val RMSE 0.624 (best 0.619 @ 39) 2051s
+  C_CheMeleon_mask_random82_s0_c_mask ep 50 val RMSE 0.609 (best 0.609 @ 50) 2563s
+  C_CheMeleon_mask_random82_s0_c_mask ep 60 val RMSE 0.677 (best 0.605 @ 53) 3076s
+  C_CheMeleon_mask_random82_s0_c_mask ep 70 val RMSE 0.614 (best 0.600 @ 68) 3587s
+  C_CheMeleon_mask_random82_s0_c_mask ep 80 val RMSE 0.598 (best 0.598 @ 73) 4092s
+  C_CheMeleon_mask_random82_s0_c_mask ep 90 val RMSE 0.610 (best 0.596 @ 83) 4597s
+  C_CheMeleon_mask_random82_s0_c_mask ep 100 val RMSE 0.608 (best 0.596 @ 83) 5103s
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'intact', 'best_epoch': 83, 'mean_abs_change': 0.0, 'across_protein_sd': 0.5746713876724243, 'R2_HDAC6': 0.671220064163208, 'pair_order_acc': np.float64(0.9036013095671153), 'kendall_tau': 0.652570445399004, 'sel_pearson': 0.7934086918830872}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'swap_cyclic', 'best_epoch': 83, 'mean_abs_change': 0.5513836741447449, 'across_protein_sd': 0.503831684589386, 'R2_HDAC6': -1.0228967666625977, 'pair_order_acc': np.float64(0.5441978901418698), 'kendall_tau': 0.12746920906980774, 'sel_pearson': 0.09962143003940582}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'shuffle_residues', 'best_epoch': 83, 'mean_abs_change': 0.12841066718101501, 'across_protein_sd': 0.4938391149044037, 'R2_HDAC6': 0.6522315740585327, 'pair_order_acc': np.float64(0.8908694070571117), 'kendall_tau': 0.5912200898836824, 'sel_pearson': 0.7738239169120789}
+{'variant': 'C_CheMeleon+mask', 'split': 'random82_s0', 'test': 'mean_protein', 'best_epoch': 83, 'mean_abs_change': 0.5656138062477112, 'across_protein_sd': 0.17459340393543243, 'R2_HDAC6': -0.6783597469329834, 'pair_order_acc': np.float64(0.6100400145507457), 'kendall_tau': 0.2110790418575599, 'sel_pearson': -0.16301415860652924}
+{
+ "HDAC6": {
+  "len": 1215,
+  "pad_mass_frac": 0.0,
+  "profile_corr_between_compounds": 0.9298158067921963,
+  "top10_hotspots": [
+   1052,
+   455,
+   110,
+   190,
+   307,
+   305,
+   570,
+   1095,
+   502,
+   645
+  ]
+ },
+ "HDAC1": {
+  "len": 482,
+  "pad_mass_frac": 0.602332353591919,
+  "profile_corr_between_compounds": 0.9075235707354414,
+  "top10_hotspots": [
+   19,
+   102,
+   175,
+   173,
+   285,
+   333,
+   72,
+   73,
+   183,
+   379
+  ]
+ },
+ "HDAC8": {
+  "len": 377,
+  "pad_mass_frac": 0.6886686086654663,
+  "profile_corr_between_compounds": 0.9224229834520714,
+  "top10_hotspots": [
+   235,
+   229,
+   369,
+   231,
+   285,
+   237,
+   234,
+   284,
+   217,
+   240
+  ]
+ }
+}
+LANE1_DONE

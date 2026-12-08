@@ -1,0 +1,29 @@
+family_id,family,n_records
+0,other_fluorogenic,3126
+1,enzyme assays: compounds for testing were diluted in dmso to # fold the final concentration and a ten point th,726
+2,other_unspecified,679
+3,enzymatic assay: hdac# and # reagents: flag-tagged hdacs # and # were prepared in-house by protein expression ,492
+4,inhibition of hdac# (unknown origin),349
+5,biochemical assay: the compounds disclosed herein were tested for potency against hdac# and selectivity agains,292
+6,enzyme assay: compounds for testing were diluted in dmso to # fold the final concentration and a ten point thr,286
+7,enzymatic activity assay: all enzymatic reactions were conducted in duplicate at room temperature for # hours ,196
+8,determination of ic# values for inhibition of enzymatic assay of human hdac# with custom peptide substrate,149
+9,"in vitro enzymatic assay: the assay principle is well known and all necessary reagents like enzymes, substrate",144
+10,inhibition of hdac#,110
+11,"histone deacetylase assay : histone deacetylase assay was done as per manufacturer's instructions. briefly, as",96
+12,inhibition assay: a similar assay procedure as described in test # was used for hdac#. human recombinant full ,94
+13,inhibition of human recombinant hdac#,74
+14,inhibition of recombinant full length human n-terminal gst-tagged hdac# expressed in baculovirus infected sf# ,63
+15,other_luminescence,62
+16,inhibition of hdac# (unknown origin) using rhkk(ac)amc as substrate,62
+17,inhibition of recombinant hdac# expressed in hek# cells,57
+18,inhibition of recombinant human n-terminal gst-tagged hdac# (# to # residues) expressed in baculovirus infecte,56
+19,"in vitro enzymatic hdacs assays: all examples were tested in hdac#, #, #, # and # in vitro enzymatic assays. t",56
+20,other_hplc_ms,53
+21,inhibition of recombinant hdac# (unknown origin) using boc-lys(acetyl)-amc as substrate preincubated for # hr ,49
+22,"enzyme assay: enzyme activity of hdac#,# is determined using the substrate ac-lys-tyr-lys(ac)-amc while the en",45
+23,inhibition of hdac# (unknown origin) using bml-ki# as substrate preincubated for # hrs followed by substrate a,44
+24,inhibition of full length recombinant human n-terminal gst tagged hdac# expressed in baculovirus infected sf# ,42
+25,inhibition of human hdac# using boc-lys (acetyl)-amc as substrate pretreated with compound for # hrs followed ,42
+26,"hdac activity assay: hdac assay is performed using fluorescently-labeled acetylated substrate, which comprises",41
+27,inhibition of hdac# (unknown origin) using ac-leuglyly-s(ac)-amc as substrate preincubated for # mins followed,36

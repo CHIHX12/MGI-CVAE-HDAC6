@@ -1,0 +1,109 @@
+repr,kind,who,subset,R2,MAE,RMSE,Pearson,Spearman
+ecfp2_bin,random,Ens5,train,0.657±0.006,0.456±0.002,0.611±0.004,0.811±0.004,0.788±0.004
+ecfp2_bin,random,single(mean of 5),train,0.656±0.007,0.457±0.003,0.612±0.004,0.810±0.004,0.788±0.004
+ecfp2_bin,random,Ens5,test,0.459±0.034,0.581±0.008,0.771±0.018,0.691±0.017,0.678±0.015
+ecfp2_bin,random,single(mean of 5),test,0.458±0.034,0.581±0.008,0.772±0.018,0.691±0.017,0.678±0.015
+ecfp2_bin,random,Ens5,ext,-1.233±0.264,0.727±0.034,0.937±0.055,0.385±0.016,0.382±0.019
+ecfp2_bin,random,single(mean of 5),ext,-1.237±0.266,0.728±0.034,0.938±0.056,0.385±0.016,0.382±0.019
+ecfp2_bin,scaffold,Ens5,train,0.663±0.006,0.448±0.005,0.603±0.006,0.814±0.003,0.793±0.003
+ecfp2_bin,scaffold,single(mean of 5),train,0.662±0.006,0.449±0.005,0.604±0.006,0.814±0.003,0.793±0.003
+ecfp2_bin,scaffold,Ens5,test,0.311±0.087,0.673±0.040,0.880±0.060,0.613±0.038,0.609±0.030
+ecfp2_bin,scaffold,single(mean of 5),test,0.310±0.087,0.674±0.040,0.881±0.060,0.613±0.038,0.609±0.030
+ecfp2_bin,scaffold,Ens5,ext,-1.198±0.338,0.715±0.053,0.929±0.074,0.380±0.033,0.382±0.031
+ecfp2_bin,scaffold,single(mean of 5),ext,-1.203±0.338,0.715±0.053,0.930±0.074,0.379±0.033,0.382±0.031
+ecfp2_bin,temporal,Ens5,train,0.690,0.440,0.589,0.831,0.812
+ecfp2_bin,temporal,single(mean of 5),train,0.689,0.441,0.590,0.830,0.812
+ecfp2_bin,temporal,Ens5,test,-0.407,0.908,1.144,0.217,0.230
+ecfp2_bin,temporal,single(mean of 5),test,-0.409,0.908,1.145,0.217,0.230
+ecfp2_bin,temporal,Ens5,ext,-1.631,0.760,1.019,0.347,0.343
+ecfp2_bin,temporal,single(mean of 5),ext,-1.636,0.761,1.020,0.346,0.343
+ecfp2_cnt,random,Ens5,train,0.646±0.006,0.466±0.002,0.621±0.003,0.804±0.004,0.785±0.004
+ecfp2_cnt,random,single(mean of 5),train,0.645±0.006,0.467±0.002,0.622±0.004,0.803±0.004,0.785±0.004
+ecfp2_cnt,random,Ens5,test,0.462±0.032,0.580±0.009,0.769±0.014,0.691±0.017,0.681±0.015
+ecfp2_cnt,random,single(mean of 5),test,0.461±0.032,0.581±0.009,0.770±0.014,0.691±0.017,0.681±0.015
+ecfp2_cnt,random,Ens5,ext,-0.969±0.189,0.688±0.028,0.881±0.042,0.392±0.017,0.397±0.020
+ecfp2_cnt,random,single(mean of 5),ext,-0.973±0.190,0.689±0.028,0.882±0.042,0.392±0.017,0.397±0.020
+ecfp2_cnt,scaffold,Ens5,train,0.652±0.006,0.458±0.005,0.613±0.006,0.808±0.004,0.790±0.003
+ecfp2_cnt,scaffold,single(mean of 5),train,0.651±0.006,0.459±0.005,0.613±0.006,0.808±0.004,0.789±0.003
+ecfp2_cnt,scaffold,Ens5,test,0.315±0.066,0.672±0.036,0.879±0.051,0.611±0.030,0.612±0.026
+ecfp2_cnt,scaffold,single(mean of 5),test,0.314±0.066,0.673±0.036,0.879±0.051,0.611±0.030,0.612±0.026
+ecfp2_cnt,scaffold,Ens5,ext,-1.026±0.192,0.690±0.037,0.893±0.043,0.377±0.032,0.393±0.030
+ecfp2_cnt,scaffold,single(mean of 5),ext,-1.030±0.192,0.691±0.037,0.894±0.043,0.377±0.032,0.392±0.030
+ecfp2_cnt,temporal,Ens5,train,0.682,0.447,0.596,0.826,0.810
+ecfp2_cnt,temporal,single(mean of 5),train,0.681,0.449,0.597,0.826,0.810
+ecfp2_cnt,temporal,Ens5,test,-0.430,0.912,1.153,0.223,0.246
+ecfp2_cnt,temporal,single(mean of 5),test,-0.432,0.913,1.154,0.223,0.246
+ecfp2_cnt,temporal,Ens5,ext,-1.598,0.772,1.013,0.355,0.377
+ecfp2_cnt,temporal,single(mean of 5),ext,-1.602,0.773,1.013,0.355,0.376
+ecfp4_bin,random,Ens5,train,0.862±0.002,0.291±0.003,0.388±0.003,0.929±0.001,0.920±0.001
+ecfp4_bin,random,single(mean of 5),train,0.861±0.002,0.292±0.003,0.389±0.004,0.928±0.001,0.919±0.001
+ecfp4_bin,random,Ens5,test,0.494±0.023,0.553±0.004,0.746±0.007,0.733±0.013,0.725±0.010
+ecfp4_bin,random,single(mean of 5),test,0.492±0.023,0.554±0.003,0.747±0.007,0.732±0.013,0.725±0.010
+ecfp4_bin,random,Ens5,ext,-2.040±0.183,0.869±0.033,1.095±0.033,0.278±0.023,0.237±0.022
+ecfp4_bin,random,single(mean of 5),ext,-2.050±0.183,0.870±0.033,1.097±0.033,0.277±0.023,0.237±0.023
+ecfp4_bin,scaffold,Ens5,train,0.864±0.004,0.286±0.003,0.383±0.005,0.930±0.002,0.921±0.003
+ecfp4_bin,scaffold,single(mean of 5),train,0.863±0.004,0.288±0.003,0.385±0.005,0.929±0.002,0.920±0.003
+ecfp4_bin,scaffold,Ens5,test,0.298±0.083,0.675±0.023,0.888±0.031,0.645±0.036,0.642±0.034
+ecfp4_bin,scaffold,single(mean of 5),test,0.296±0.083,0.676±0.024,0.889±0.031,0.644±0.036,0.642±0.034
+ecfp4_bin,scaffold,Ens5,ext,-2.129±0.418,0.876±0.060,1.109±0.074,0.233±0.018,0.187±0.015
+ecfp4_bin,scaffold,single(mean of 5),ext,-2.138±0.419,0.877±0.060,1.111±0.074,0.233±0.018,0.187±0.015
+ecfp4_bin,temporal,Ens5,train,0.876,0.279,0.372,0.936,0.929
+ecfp4_bin,temporal,single(mean of 5),train,0.875,0.281,0.373,0.936,0.929
+ecfp4_bin,temporal,Ens5,test,-0.674,0.926,1.248,0.317,0.298
+ecfp4_bin,temporal,single(mean of 5),test,-0.677,0.927,1.249,0.317,0.298
+ecfp4_bin,temporal,Ens5,ext,-2.030,0.820,1.094,0.216,0.185
+ecfp4_bin,temporal,single(mean of 5),ext,-2.038,0.821,1.095,0.216,0.185
+ecfp4_cnt,random,Ens5,train,0.835±0.003,0.320±0.002,0.424±0.003,0.914±0.002,0.904±0.002
+ecfp4_cnt,random,single(mean of 5),train,0.834±0.003,0.321±0.003,0.426±0.003,0.913±0.002,0.904±0.002
+ecfp4_cnt,random,Ens5,test,0.489±0.030,0.558±0.004,0.749±0.009,0.728±0.016,0.719±0.015
+ecfp4_cnt,random,single(mean of 5),test,0.488±0.030,0.559±0.004,0.750±0.009,0.728±0.016,0.719±0.015
+ecfp4_cnt,random,Ens5,ext,-1.681±0.195,0.820±0.035,1.028±0.037,0.309±0.022,0.280±0.025
+ecfp4_cnt,random,single(mean of 5),ext,-1.689±0.196,0.821±0.035,1.030±0.037,0.309±0.022,0.280±0.025
+ecfp4_cnt,scaffold,Ens5,train,0.838±0.004,0.315±0.003,0.418±0.005,0.916±0.002,0.906±0.002
+ecfp4_cnt,scaffold,single(mean of 5),train,0.837±0.004,0.316±0.003,0.419±0.004,0.915±0.002,0.906±0.002
+ecfp4_cnt,scaffold,Ens5,test,0.310±0.071,0.673±0.020,0.881±0.027,0.642±0.033,0.638±0.030
+ecfp4_cnt,scaffold,single(mean of 5),test,0.308±0.072,0.674±0.021,0.882±0.027,0.642±0.033,0.637±0.030
+ecfp4_cnt,scaffold,Ens5,ext,-1.683±0.297,0.813±0.047,1.028±0.057,0.272±0.018,0.243±0.015
+ecfp4_cnt,scaffold,single(mean of 5),ext,-1.690±0.297,0.814±0.047,1.029±0.057,0.272±0.018,0.243±0.014
+ecfp4_cnt,temporal,Ens5,train,0.850,0.309,0.409,0.922,0.916
+ecfp4_cnt,temporal,single(mean of 5),train,0.849,0.309,0.410,0.922,0.915
+ecfp4_cnt,temporal,Ens5,test,-0.520,0.913,1.189,0.319,0.277
+ecfp4_cnt,temporal,single(mean of 5),test,-0.523,0.914,1.190,0.319,0.277
+ecfp4_cnt,temporal,Ens5,ext,-1.470,0.740,0.987,0.252,0.237
+ecfp4_cnt,temporal,single(mean of 5),ext,-1.475,0.741,0.988,0.251,0.236
+ecfp6_bin,random,Ens5,train,0.908±0.001,0.241±0.002,0.316±0.002,0.953±0.000,0.943±0.001
+ecfp6_bin,random,single(mean of 5),train,0.907±0.001,0.243±0.001,0.319±0.002,0.953±0.000,0.943±0.001
+ecfp6_bin,random,Ens5,test,0.500±0.020,0.553±0.003,0.741±0.011,0.738±0.014,0.729±0.009
+ecfp6_bin,random,single(mean of 5),test,0.498±0.020,0.554±0.003,0.743±0.011,0.737±0.014,0.728±0.010
+ecfp6_bin,random,Ens5,ext,-2.157±0.282,0.878±0.035,1.115±0.049,0.203±0.046,0.163±0.054
+ecfp6_bin,random,single(mean of 5),ext,-2.170±0.282,0.879±0.035,1.118±0.049,0.203±0.046,0.163±0.054
+ecfp6_bin,scaffold,Ens5,train,0.908±0.002,0.238±0.003,0.315±0.004,0.953±0.001,0.944±0.001
+ecfp6_bin,scaffold,single(mean of 5),train,0.907±0.002,0.241±0.003,0.317±0.005,0.953±0.001,0.943±0.001
+ecfp6_bin,scaffold,Ens5,test,0.303±0.033,0.668±0.007,0.886±0.018,0.651±0.014,0.646±0.022
+ecfp6_bin,scaffold,single(mean of 5),test,0.300±0.033,0.670±0.007,0.888±0.018,0.650±0.014,0.646±0.022
+ecfp6_bin,scaffold,Ens5,ext,-2.253±0.292,0.887±0.046,1.132±0.051,0.165±0.035,0.116±0.031
+ecfp6_bin,scaffold,single(mean of 5),ext,-2.268±0.292,0.889±0.046,1.135±0.051,0.165±0.034,0.116±0.031
+ecfp6_bin,temporal,Ens5,train,0.912,0.237,0.313,0.955,0.948
+ecfp6_bin,temporal,single(mean of 5),train,0.911,0.239,0.316,0.955,0.948
+ecfp6_bin,temporal,Ens5,test,-0.862,1.038,1.316,0.323,0.311
+ecfp6_bin,temporal,single(mean of 5),test,-0.869,1.040,1.318,0.323,0.311
+ecfp6_bin,temporal,Ens5,ext,-4.742,1.203,1.505,0.126,0.077
+ecfp6_bin,temporal,single(mean of 5),ext,-4.757,1.204,1.507,0.126,0.077
+ecfp6_cnt,random,Ens5,train,0.871±0.001,0.287±0.002,0.374±0.001,0.934±0.001,0.922±0.001
+ecfp6_cnt,random,single(mean of 5),train,0.870±0.001,0.288±0.002,0.376±0.001,0.933±0.001,0.922±0.001
+ecfp6_cnt,random,Ens5,test,0.494±0.028,0.557±0.008,0.745±0.007,0.733±0.017,0.722±0.012
+ecfp6_cnt,random,single(mean of 5),test,0.493±0.027,0.558±0.008,0.747±0.007,0.732±0.017,0.722±0.012
+ecfp6_cnt,random,Ens5,ext,-1.937±0.265,0.837±0.037,1.076±0.049,0.217±0.047,0.185±0.053
+ecfp6_cnt,random,single(mean of 5),ext,-1.945±0.265,0.839±0.037,1.077±0.048,0.217±0.047,0.185±0.053
+ecfp6_cnt,scaffold,Ens5,train,0.874±0.003,0.282±0.003,0.369±0.006,0.935±0.001,0.924±0.001
+ecfp6_cnt,scaffold,single(mean of 5),train,0.873±0.003,0.283±0.004,0.371±0.006,0.935±0.001,0.924±0.001
+ecfp6_cnt,scaffold,Ens5,test,0.304±0.033,0.671±0.013,0.885±0.018,0.648±0.011,0.642±0.019
+ecfp6_cnt,scaffold,single(mean of 5),test,0.303±0.033,0.672±0.013,0.887±0.018,0.647±0.011,0.641±0.019
+ecfp6_cnt,scaffold,Ens5,ext,-1.951±0.225,0.844±0.031,1.079±0.041,0.187±0.018,0.148±0.018
+ecfp6_cnt,scaffold,single(mean of 5),ext,-1.959±0.225,0.845±0.031,1.080±0.041,0.187±0.018,0.147±0.018
+ecfp6_cnt,temporal,Ens5,train,0.883,0.276,0.362,0.940,0.932
+ecfp6_cnt,temporal,single(mean of 5),train,0.881,0.278,0.364,0.939,0.932
+ecfp6_cnt,temporal,Ens5,test,-0.610,0.958,1.224,0.342,0.331
+ecfp6_cnt,temporal,single(mean of 5),test,-0.614,0.959,1.225,0.342,0.330
+ecfp6_cnt,temporal,Ens5,ext,-4.113,1.135,1.421,0.169,0.129
+ecfp6_cnt,temporal,single(mean of 5),ext,-4.122,1.136,1.422,0.169,0.129

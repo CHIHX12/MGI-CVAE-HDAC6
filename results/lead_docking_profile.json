@@ -1,0 +1,226 @@
+[
+ {
+  "tag": "NM1",
+  "label": "New Molecule 1",
+  "smiles": "CC(C)(Nc1ncc(C(=O)SO)cc1F)c1ccccc1",
+  "score_mean": -7.35,
+  "score_sd": 0.1,
+  "score_best": -7.49,
+  "zn_min_mean": 7.13,
+  "zn_min_sd": 0.16,
+  "zn_min_atom": "N",
+  "zn_second_mean": 8.76,
+  "zn_second_atom": "N",
+  "bidentate_like": false,
+  "per_seed": [
+   {
+    "seed": 1,
+    "score": -7.424,
+    "zn_min": 7.361165683602414,
+    "zn_min_atom": "N",
+    "zn_second": 8.955250306087557,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 2,
+    "score": -7.487,
+    "zn_min": 7.234858731642992,
+    "zn_min_atom": "N",
+    "zn_second": 8.76874889808209,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 3,
+    "score": -7.304,
+    "zn_min": 7.02265567754039,
+    "zn_min_atom": "N",
+    "zn_second": 8.656605550888182,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 4,
+    "score": -7.29,
+    "zn_min": 7.009592994767063,
+    "zn_min_atom": "N",
+    "zn_second": 8.698129571191505,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 5,
+    "score": -7.236,
+    "zn_min": 7.010372254382876,
+    "zn_min_atom": "N",
+    "zn_second": 8.724090766875445,
+    "zn_second_atom": "N"
+   }
+  ]
+ },
+ {
+  "tag": "NM2",
+  "label": "New Molecule 2",
+  "smiles": "CN1CCc2c(n(Cc3ccc(C(=O)NN)cc3)c3ccccc23)C1",
+  "score_mean": -9.73,
+  "score_sd": 0.01,
+  "score_best": -9.74,
+  "zn_min_mean": 2.63,
+  "zn_min_sd": 0.01,
+  "zn_min_atom": "O",
+  "zn_second_mean": 4.27,
+  "zn_second_atom": "N",
+  "bidentate_like": false,
+  "per_seed": [
+   {
+    "seed": 1,
+    "score": -9.716,
+    "zn_min": 2.6545541347353145,
+    "zn_min_atom": "O",
+    "zn_second": 4.275372620195751,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 2,
+    "score": -9.745,
+    "zn_min": 2.6345124218961034,
+    "zn_min_atom": "O",
+    "zn_second": 4.290263504956982,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 3,
+    "score": -9.725,
+    "zn_min": 2.6259582021834658,
+    "zn_min_atom": "O",
+    "zn_second": 4.252141340420491,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 4,
+    "score": -9.732,
+    "zn_min": 2.6251027923117998,
+    "zn_min_atom": "O",
+    "zn_second": 4.248511450237332,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 5,
+    "score": -9.728,
+    "zn_min": 2.6259445731452904,
+    "zn_min_atom": "O",
+    "zn_second": 4.268304745665233,
+    "zn_second_atom": "N"
+   }
+  ]
+ },
+ {
+  "tag": "NM1_parent",
+  "label": "Hydroxamate parent of NM1",
+  "smiles": "CC(C)(Nc1ncc(C(=O)NO)cc1F)c1ccccc1",
+  "score_mean": -8.08,
+  "score_sd": 0.01,
+  "score_best": -8.1,
+  "zn_min_mean": 2.49,
+  "zn_min_sd": 0.01,
+  "zn_min_atom": "O",
+  "zn_second_mean": 4.06,
+  "zn_second_atom": "O",
+  "bidentate_like": false,
+  "per_seed": [
+   {
+    "seed": 1,
+    "score": -8.076,
+    "zn_min": 2.5053770265807707,
+    "zn_min_atom": "O",
+    "zn_second": 4.049745447158523,
+    "zn_second_atom": "O"
+   },
+   {
+    "seed": 2,
+    "score": -8.073,
+    "zn_min": 2.5016646892741483,
+    "zn_min_atom": "O",
+    "zn_second": 4.102402294305845,
+    "zn_second_atom": "O"
+   },
+   {
+    "seed": 3,
+    "score": -8.096,
+    "zn_min": 2.489178988301654,
+    "zn_min_atom": "O",
+    "zn_second": 4.030647654139387,
+    "zn_second_atom": "O"
+   },
+   {
+    "seed": 4,
+    "score": -8.078,
+    "zn_min": 2.4862521855432482,
+    "zn_min_atom": "O",
+    "zn_second": 4.058218933059277,
+    "zn_second_atom": "O"
+   },
+   {
+    "seed": 5,
+    "score": -8.064,
+    "zn_min": 2.4872260909090365,
+    "zn_min_atom": "O",
+    "zn_second": 4.054343255792211,
+    "zn_second_atom": "O"
+   }
+  ]
+ },
+ {
+  "tag": "NM2_parent",
+  "label": "Tubastatin A (parent of NM2)",
+  "smiles": "CN1CCc2c(n(Cc3ccc(C(=O)NO)cc3)c3ccccc23)C1",
+  "score_mean": -9.85,
+  "score_sd": 0.02,
+  "score_best": -9.86,
+  "zn_min_mean": 2.62,
+  "zn_min_sd": 0.02,
+  "zn_min_atom": "O",
+  "zn_second_mean": 4.27,
+  "zn_second_atom": "N",
+  "bidentate_like": false,
+  "per_seed": [
+   {
+    "seed": 1,
+    "score": -9.811,
+    "zn_min": 2.6236501544263864,
+    "zn_min_atom": "O",
+    "zn_second": 4.25760798764159,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 2,
+    "score": -9.847,
+    "zn_min": 2.6384176986096084,
+    "zn_min_atom": "O",
+    "zn_second": 4.291920675439464,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 3,
+    "score": -9.858,
+    "zn_min": 2.6501785786302956,
+    "zn_min_atom": "O",
+    "zn_second": 4.306059800182502,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 4,
+    "score": -9.864,
+    "zn_min": 2.59807392061658,
+    "zn_min_atom": "O",
+    "zn_second": 4.2559819469106515,
+    "zn_second_atom": "N"
+   },
+   {
+    "seed": 5,
+    "score": -9.846,
+    "zn_min": 2.6075717323297756,
+    "zn_min_atom": "O",
+    "zn_second": 4.213505963453785,
+    "zn_second_atom": "N"
+   }
+  ]
+ }
+]

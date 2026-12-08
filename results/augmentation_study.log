@@ -1,0 +1,30 @@
+random82_s0 done
+random82_s1 done
+random82_s2 done
+random82_s3 done
+random82_s4 done
+scaffold82_s0 done
+scaffold82_s1 done
+scaffold82_s2 done
+scaffold82_s3 done
+scaffold82_s4 done
+B seed 0
+B seed 1
+B seed 2
+B seed 3
+B seed 4
+                                           R2           MAE          RMSE       
+                                         mean    std   mean    std   mean    std
+order                 kind     aug                                              
+A split-then-augment  random   exact    0.671  0.011  0.423  0.007  0.601  0.010
+                               noaug    0.675  0.013  0.421  0.003  0.597  0.008
+                               thin0.5  0.653  0.023  0.435  0.006  0.617  0.012
+                               thin0.7  0.654  0.013  0.433  0.002  0.617  0.006
+                               thin0.9  0.666  0.018  0.426  0.004  0.606  0.010
+                      scaffold exact    0.585  0.022  0.494  0.021  0.684  0.023
+                               noaug    0.591  0.034  0.496  0.020  0.678  0.025
+                               thin0.5  0.553  0.033  0.515  0.017  0.710  0.030
+                               thin0.7  0.570  0.022  0.503  0.019  0.696  0.023
+                               thin0.9  0.584  0.020  0.495  0.018  0.685  0.024
+B augment-then-split  rowsplit exact    0.976  0.006  0.113  0.014  0.160  0.019
+                               thin0.9  0.971  0.002  0.127  0.003  0.179  0.006

@@ -1,0 +1,28 @@
+features built 13s; CheMeleon atom states (342112, 2048); compounds 11535; pairs 24000
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  random82_s0 B_GCN+rank ep 10 val RMSE 1.038 (best 1.028 @ 8) 618s
+  random82_s0 B_GCN+rank ep 20 val RMSE 0.920 (best 0.918 @ 18) 1275s
+  random82_s0 B_GCN+rank ep 30 val RMSE 0.857 (best 0.847 @ 27) 1931s
+  random82_s0 B_GCN+rank ep 40 val RMSE 0.889 (best 0.836 @ 37) 2585s
+  random82_s0 B_GCN+rank ep 50 val RMSE 0.801 (best 0.791 @ 49) 3240s
+  random82_s0 B_GCN+rank ep 60 val RMSE 0.836 (best 0.779 @ 52) 3888s
+  random82_s0 B_GCN+rank ep 70 val RMSE 0.770 (best 0.766 @ 66) 4594s
+  random82_s0 B_GCN+rank ep 80 val RMSE 0.738 (best 0.738 @ 80) 5343s
+  random82_s0 B_GCN+rank ep 90 val RMSE 0.763 (best 0.738 @ 80) 6102s
+  random82_s0 B_GCN+rank ep 100 val RMSE 0.739 (best 0.727 @ 99) 6862s
+RESULT {'split': 'random82_s0', 'variant': 'B_GCN+rank', 'best_epoch': 99, 'R2': 0.52, 'MAE': 0.538, 'AUC_100nM_vs_10uM': 0.951, 'ext_R2': -1.078, 'ext_MAE': 0.72, 'kendall_tau': 0.582, 'pair_order_acc': np.float64(0.857), 'sel_pearson': 0.668, 'secs': 6865.789}
+/root/hdac6_venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+  scaffold82_s0 B_GCN+rank ep 10 val RMSE 0.959 (best 0.930 @ 9) 731s
+  scaffold82_s0 B_GCN+rank ep 20 val RMSE 0.849 (best 0.849 @ 20) 1461s
+  scaffold82_s0 B_GCN+rank ep 30 val RMSE 0.803 (best 0.789 @ 29) 2183s
+  scaffold82_s0 B_GCN+rank ep 40 val RMSE 0.764 (best 0.759 @ 35) 2909s
+  scaffold82_s0 B_GCN+rank ep 50 val RMSE 0.760 (best 0.744 @ 49) 3582s
+  scaffold82_s0 B_GCN+rank ep 60 val RMSE 0.732 (best 0.711 @ 58) 4305s
+  scaffold82_s0 B_GCN+rank ep 70 val RMSE 0.697 (best 0.693 @ 63) 5026s
+  scaffold82_s0 B_GCN+rank ep 80 val RMSE 0.691 (best 0.691 @ 80) 5749s
+  scaffold82_s0 B_GCN+rank ep 90 val RMSE 0.717 (best 0.671 @ 87) 6474s
+  scaffold82_s0 B_GCN+rank ep 100 val RMSE 0.719 (best 0.671 @ 87) 7031s
+RESULT {'split': 'scaffold82_s0', 'variant': 'B_GCN+rank', 'best_epoch': 87, 'R2': 0.466, 'MAE': 0.588, 'AUC_100nM_vs_10uM': 0.948, 'ext_R2': -0.879, 'ext_MAE': 0.66, 'kendall_tau': 0.547, 'pair_order_acc': np.float64(0.831), 'sel_pearson': 0.611, 'secs': 7033.74}
+B_finished

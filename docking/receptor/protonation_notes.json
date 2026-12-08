@@ -1,0 +1,26 @@
+{
+ "flipped_His_vs_crystal": [
+  "HID540 (ND1 moved 2.3 A)",
+  "HIE547 (ND1 moved 2.3 A)",
+  "HIP651 (ND1 moved 2.3 A)"
+ ],
+ "His610": "HID (acceptors near ND1/NE2 = 1/0)",
+ "His651": "HIE (crystal ring orientation restored)",
+ "His611": "HIE (kept; PROPKA pKa 0.76)",
+ "Zn_coordination_in_receptor": {
+  "ASP649:OD1": 2.18,
+  "HIE651:ND1": 2.11,
+  "ASP742:OD2": 2.06
+ },
+ "ring_NH_hydrogens": {
+  "610": [
+   "HD1"
+  ],
+  "611": [
+   "HE2"
+  ],
+  "651": [
+   "HE2"
+  ]
+ }
+}

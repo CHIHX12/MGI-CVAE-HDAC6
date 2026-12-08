@@ -1,0 +1,14 @@
+ecfp6_cnt random82_s0 205s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=175 | train R2=0.995 | test R2=0.668 MAE=0.417 RMSE=0.602 | ext R2=-0.487 r=0.328
+ecfp6_cnt random82_s1 210s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=235 | train R2=0.994 | test R2=0.665 MAE=0.413 RMSE=0.591 | ext R2=-0.476 r=0.312
+ecfp6_cnt random82_s2 214s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.1, "in_drop": 0.2} epochs=270 | train R2=0.985 | test R2=0.686 MAE=0.421 RMSE=0.596 | ext R2=-0.555 r=0.284
+ecfp6_cnt random82_s3 207s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=200 | train R2=0.996 | test R2=0.703 MAE=0.401 RMSE=0.568 | ext R2=-0.427 r=0.315
+ecfp6_cnt random82_s4 267s | chosen={"lr": 0.001, "wd": 1.0, "drop": 0.2, "in_drop": 0.4} epochs=290 | train R2=0.971 | test R2=0.711 MAE=0.414 RMSE=0.577 | ext R2=-0.351 r=0.318
+ecfp6_cnt scaffold82_s0 275s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=140 | train R2=0.982 | test R2=0.549 MAE=0.525 RMSE=0.714 | ext R2=-0.402 r=0.292
+ecfp6_cnt scaffold82_s1 405s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=215 | train R2=0.995 | test R2=0.602 MAE=0.459 RMSE=0.636 | ext R2=-0.659 r=0.232
+ecfp6_cnt scaffold82_s2 218s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.1, "in_drop": 0.2} epochs=150 | train R2=0.996 | test R2=0.616 MAE=0.477 RMSE=0.656 | ext R2=-0.527 r=0.293
+ecfp6_cnt scaffold82_s3 262s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=155 | train R2=0.994 | test R2=0.619 MAE=0.491 RMSE=0.687 | ext R2=-0.595 r=0.237
+ecfp6_cnt scaffold82_s4 389s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=255 | train R2=0.995 | test R2=0.641 MAE=0.464 RMSE=0.639 | ext R2=-0.523 r=0.282
+ecfp6_cnt temporal82 371s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=145 | train R2=0.987 | test R2=-0.009 MAE=0.742 RMSE=0.969 | ext R2=-0.625 r=0.228
+ecfp6_cnt random82_s0 SHUFFLED 39s | chosen={"lr": 0.001, "wd": 0.3, "drop": 0.2, "in_drop": 0.2} epochs=175 | train R2=0.978 | test R2=-0.374 MAE=0.987 RMSE=1.224 | ext R2=-0.499 r=-0.137
+ecfp6_cnt scaffold82_s0 SHUFFLED 31s | chosen={"lr": 0.0005, "wd": 0.3, "drop": 0.2, "in_drop": 0.4} epochs=140 | train R2=0.939 | test R2=-0.337 MAE=0.974 RMSE=1.230 | ext R2=-0.328 r=-0.051
+done

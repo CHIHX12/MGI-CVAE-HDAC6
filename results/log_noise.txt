@@ -1,0 +1,12 @@
+random82_s0 99s | test R2 baseline(MSE): 0.684 | V1_huber: 0.680 | V2_huber_repl: 0.675 | V3_huber_clean: 0.681 | V4_selftrain_it1: 0.681 | V4_selftrain_it2: 0.678
+random82_s1 50s | test R2 baseline(MSE): 0.687 | V1_huber: 0.684 | V2_huber_repl: 0.686 | V3_huber_clean: 0.684 | V4_selftrain_it1: 0.687 | V4_selftrain_it2: 0.690
+random82_s2 66s | test R2 baseline(MSE): 0.698 | V1_huber: 0.699 | V2_huber_repl: 0.699 | V3_huber_clean: 0.699 | V4_selftrain_it1: 0.696 | V4_selftrain_it2: 0.697
+random82_s3 89s | test R2 baseline(MSE): 0.725 | V1_huber: 0.722 | V2_huber_repl: 0.722 | V3_huber_clean: 0.725 | V4_selftrain_it1: 0.720 | V4_selftrain_it2: 0.724
+random82_s4 65s | test R2 baseline(MSE): 0.730 | V1_huber: 0.731 | V2_huber_repl: 0.728 | V3_huber_clean: 0.738 | V4_selftrain_it1: 0.734 | V4_selftrain_it2: 0.733
+scaffold82_s0 68s | test R2 baseline(MSE): 0.598 | V1_huber: 0.607 | V2_huber_repl: 0.597 | V3_huber_clean: 0.596 | V4_selftrain_it1: 0.600 | V4_selftrain_it2: 0.592
+scaffold82_s1 106s | test R2 baseline(MSE): 0.611 | V1_huber: 0.608 | V2_huber_repl: 0.613 | V3_huber_clean: 0.607 | V4_selftrain_it1: 0.588 | V4_selftrain_it2: 0.595
+scaffold82_s2 119s | test R2 baseline(MSE): 0.664 | V1_huber: 0.653 | V2_huber_repl: 0.660 | V3_huber_clean: 0.656 | V4_selftrain_it1: 0.649 | V4_selftrain_it2: 0.649
+scaffold82_s3 59s | test R2 baseline(MSE): 0.650 | V1_huber: 0.650 | V2_huber_repl: 0.651 | V3_huber_clean: 0.652 | V4_selftrain_it1: 0.654 | V4_selftrain_it2: 0.649
+scaffold82_s4 169s | test R2 baseline(MSE): 0.629 | V1_huber: 0.628 | V2_huber_repl: 0.630 | V3_huber_clean: 0.628 | V4_selftrain_it1: 0.632 | V4_selftrain_it2: 0.634
+temporal82 168s | test R2 baseline(MSE): 0.158 | V1_huber: 0.171 | V2_huber_repl: 0.199 | V3_huber_clean: 0.188 | V4_selftrain_it1: 0.150 | V4_selftrain_it2: 0.169
+done

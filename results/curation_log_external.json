@@ -1,0 +1,22 @@
+{
+  "raw_rows": 10770,
+  "HDAC6_rows": 5537,
+  "IC50_rows": 5529,
+  "exact_value": 4973,
+  "valid_range": 4973,
+  "after_structure_std": 4972,
+  "unique_parents": 3424,
+  "after_conflict_filter": 3288,
+  "overlap_with_ChEMBL_removed": 1863,
+  "external_final": 1425,
+  "pIC50_summary": {
+    "count": 1425.0,
+    "mean": 7.064,
+    "std": 0.628,
+    "min": 4.408,
+    "25%": 6.623,
+    "50%": 7.201,
+    "75%": 7.409,
+    "max": 10.0
+  }
+}

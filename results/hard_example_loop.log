@@ -1,0 +1,15 @@
+{'iteration': 0, 'n_train': 4183, 'n_test': 1046, 'test_R2': 0.65, 'train_R2': 0.974, 'holdout_R2': 0.686, 'holdout_MAE': 0.398, 'ext_R2': -0.835, 'ext_MAE': 0.654, 'test_MAE': 0.438} 10s
+{'iteration': 10, 'n_train': 4193, 'n_test': 1036, 'test_R2': 0.702, 'train_R2': 0.975, 'holdout_R2': 0.675, 'holdout_MAE': 0.407, 'ext_R2': -1.337, 'ext_MAE': 0.755, 'test_MAE': 0.415} 98s
+{'iteration': 20, 'n_train': 4203, 'n_test': 1026, 'test_R2': 0.725, 'train_R2': 0.974, 'holdout_R2': 0.689, 'holdout_MAE': 0.41, 'ext_R2': -1.647, 'ext_MAE': 0.788, 'test_MAE': 0.404} 248s
+{'iteration': 30, 'n_train': 4213, 'n_test': 1016, 'test_R2': 0.744, 'train_R2': 0.977, 'holdout_R2': 0.677, 'holdout_MAE': 0.411, 'ext_R2': -1.274, 'ext_MAE': 0.743, 'test_MAE': 0.389} 377s
+{'iteration': 40, 'n_train': 4223, 'n_test': 1006, 'test_R2': 0.751, 'train_R2': 0.971, 'holdout_R2': 0.715, 'holdout_MAE': 0.401, 'ext_R2': -1.718, 'ext_MAE': 0.809, 'test_MAE': 0.39} 482s
+{'iteration': 50, 'n_train': 4233, 'n_test': 996, 'test_R2': 0.781, 'train_R2': 0.972, 'holdout_R2': 0.716, 'holdout_MAE': 0.397, 'ext_R2': -1.267, 'ext_MAE': 0.732, 'test_MAE': 0.365} 584s
+{'iteration': 60, 'n_train': 4243, 'n_test': 986, 'test_R2': 0.784, 'train_R2': 0.976, 'holdout_R2': 0.702, 'holdout_MAE': 0.403, 'ext_R2': -1.353, 'ext_MAE': 0.765, 'test_MAE': 0.361} 677s
+{'iteration': 70, 'n_train': 4253, 'n_test': 976, 'test_R2': 0.793, 'train_R2': 0.976, 'holdout_R2': 0.706, 'holdout_MAE': 0.394, 'ext_R2': -1.289, 'ext_MAE': 0.758, 'test_MAE': 0.349} 779s
+{'iteration': 80, 'n_train': 4263, 'n_test': 966, 'test_R2': 0.808, 'train_R2': 0.977, 'holdout_R2': 0.669, 'holdout_MAE': 0.409, 'ext_R2': -1.32, 'ext_MAE': 0.736, 'test_MAE': 0.34} 836s
+{'iteration': 90, 'n_train': 4273, 'n_test': 956, 'test_R2': 0.803, 'train_R2': 0.973, 'holdout_R2': 0.695, 'holdout_MAE': 0.401, 'ext_R2': -1.128, 'ext_MAE': 0.703, 'test_MAE': 0.346} 943s
+{'iteration': 100, 'n_train': 4283, 'n_test': 946, 'test_R2': 0.819, 'train_R2': 0.976, 'holdout_R2': 0.729, 'holdout_MAE': 0.386, 'ext_R2': -1.15, 'ext_MAE': 0.735, 'test_MAE': 0.329} 1000s
+{'iteration': 110, 'n_train': 4293, 'n_test': 936, 'test_R2': 0.82, 'train_R2': 0.971, 'holdout_R2': 0.707, 'holdout_MAE': 0.398, 'ext_R2': -1.525, 'ext_MAE': 0.783, 'test_MAE': 0.328} 1109s
+{'iteration': 120, 'n_train': 4303, 'n_test': 926, 'test_R2': 0.828, 'train_R2': 0.973, 'holdout_R2': 0.703, 'holdout_MAE': 0.401, 'ext_R2': -1.729, 'ext_MAE': 0.813, 'test_MAE': 0.324} 1170s
+{'iteration': 130, 'n_train': 4313, 'n_test': 916, 'test_R2': 0.84, 'train_R2': 0.975, 'holdout_R2': 0.726, 'holdout_MAE': 0.385, 'ext_R2': -1.437, 'ext_MAE': 0.757, 'test_MAE': 0.311} 1274s
+{'iteration': 140, 'n_train': 4323, 'n_test': 906, 'test_R2': 0.843, 'train_R2': 0.978, 'holdout_R2': 0.694, 'holdout_MAE': 0.392, 'ext_R2': -1.931, 'ext_MAE': 0.841, 'test_MAE': 0.309} 1358s

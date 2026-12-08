@@ -1,0 +1,79 @@
+union compounds 10999 (HDAC6 5810, isoform-only 5189); labels per task: {'HDAC6': 5810, 'HDAC1': 7579, 'HDAC2': 2470, 'HDAC3': 2432, 'HDAC8': 2734, 'HDAC10': 383}
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  random82_s0 ft lr 0.0001: best CV rmse 0.578 at epoch 95
+  random82_s0 ft lr 0.0003: best CV rmse 0.573 at epoch 90
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+TRANSFER random82_s0 113s iso labels 14022 lr 0.0003 ep 90 | test R2 0.669 MAE 0.424 | ext R2 -0.289 MAE 0.551
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  random82_s1 ft lr 0.0001: best CV rmse 0.601 at epoch 90
+  random82_s1 ft lr 0.0003: best CV rmse 0.587 at epoch 90
+TRANSFER random82_s1 216s iso labels 14030 lr 0.0003 ep 90 | test R2 0.673 MAE 0.409 | ext R2 -0.307 MAE 0.557
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  random82_s2 ft lr 0.0001: best CV rmse 0.594 at epoch 85
+  random82_s2 ft lr 0.0003: best CV rmse 0.586 at epoch 85
+TRANSFER random82_s2 208s iso labels 13989 lr 0.0003 ep 85 | test R2 0.688 MAE 0.417 | ext R2 -0.427 MAE 0.578
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  random82_s3 ft lr 0.0001: best CV rmse 0.595 at epoch 100
+  random82_s3 ft lr 0.0003: best CV rmse 0.589 at epoch 100
+TRANSFER random82_s3 207s iso labels 14012 lr 0.0003 ep 100 | test R2 0.707 MAE 0.406 | ext R2 -0.344 MAE 0.559
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  random82_s4 ft lr 0.0001: best CV rmse 0.594 at epoch 95
+  random82_s4 ft lr 0.0003: best CV rmse 0.586 at epoch 90
+TRANSFER random82_s4 210s iso labels 13912 lr 0.0003 ep 90 | test R2 0.715 MAE 0.413 | ext R2 -0.407 MAE 0.569
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  scaffold82_s0 ft lr 0.0001: best CV rmse 0.655 at epoch 95
+  scaffold82_s0 ft lr 0.0003: best CV rmse 0.645 at epoch 90
+TRANSFER scaffold82_s0 204s iso labels 13400 lr 0.0003 ep 90 | test R2 0.560 MAE 0.521 | ext R2 -0.316 MAE 0.555
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  scaffold82_s1 ft lr 0.0001: best CV rmse 0.685 at epoch 100
+  scaffold82_s1 ft lr 0.0003: best CV rmse 0.668 at epoch 70
+TRANSFER scaffold82_s1 209s iso labels 13952 lr 0.0003 ep 70 | test R2 0.612 MAE 0.458 | ext R2 -0.523 MAE 0.605
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  scaffold82_s2 ft lr 0.0001: best CV rmse 0.684 at epoch 95
+  scaffold82_s2 ft lr 0.0003: best CV rmse 0.664 at epoch 95
+TRANSFER scaffold82_s2 208s iso labels 13552 lr 0.0003 ep 95 | test R2 0.629 MAE 0.474 | ext R2 -0.346 MAE 0.572
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  scaffold82_s3 ft lr 0.0001: best CV rmse 0.678 at epoch 95
+  scaffold82_s3 ft lr 0.0003: best CV rmse 0.659 at epoch 95
+TRANSFER scaffold82_s3 210s iso labels 13424 lr 0.0003 ep 95 | test R2 0.634 MAE 0.495 | ext R2 -0.386 MAE 0.574
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  scaffold82_s4 ft lr 0.0001: best CV rmse 0.667 at epoch 100
+  scaffold82_s4 ft lr 0.0003: best CV rmse 0.652 at epoch 75
+TRANSFER scaffold82_s4 48s iso labels 13539 lr 0.0003 ep 75 | test R2 0.620 MAE 0.492 | ext R2 -0.414 MAE 0.573
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/scripts/73_transfer_isoform_82.py", line 28, in <module>
+    t0 = time.time(); s0 = int(sp.split("_s")[1]); rows_tr, te6, Ym, stat = M.split_rows(sp); Ym = Ym.copy(); Ym[:, 0] = np.nan   # HDAC6 labels never used in pretraining
+IndexError: list index out of range

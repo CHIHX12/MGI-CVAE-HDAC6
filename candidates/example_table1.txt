@@ -1,0 +1,6 @@
+name	ZBG_class	pIC50_consensus	sd_between_models	max_tanimoto_train	expected_RMSE_for_bin	cLogP	TPSA	LogBB	LLE	LE	CNS_six_criteria_passed	in_window
+Tubastatin A (not in curated set; stereo-variant entry is)	hydroxamic acid	8.265	0.169	0.778	0.523	2.8	57.5	-0.29	5.47	0.45	6	True
+Ricolinostat (not in curated set)	hydroxamic acid	8.087	0.187	0.796	0.523	4.13	107.5	-0.83	3.96	0.34	4	False
+ACY-738 (in training set)	hydroxamic acid	8.661	0.04	1.0	0.521	1.7	87.1	-0.9	6.96	0.59	6	False
+SAHA thiol analogue (hypothetical)	thiol/thioester	7.133	0.41	1.0	0.521	3.51	29.1	0.24	3.63	0.61	6	True
+SAHA hydrazide analogue (hypothetical)	hydrazide	7.191	0.105	0.719	0.523	1.96	84.2	-0.81	5.24	0.52	6	False

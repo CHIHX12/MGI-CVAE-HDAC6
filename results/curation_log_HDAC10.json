@@ -1,0 +1,48 @@
+{
+  "raw_records": 1107,
+  "raw_unique_molecules": 670,
+  "raw_standard_type_top": {
+    "IC50": 810,
+    "Inhibition": 83,
+    "Ki": 67,
+    "Activity": 53,
+    "kon": 37,
+    "k_off": 37,
+    "Tm": 7,
+    "FC": 5
+  },
+  "IC50_records": 810,
+  "relation_eq": 621,
+  "units_nM": 621,
+  "value_in_(0,1e6]nM": 621,
+  "assay_type_counts_before_B_filter": {
+    "B": 616,
+    "A": 4,
+    "T": 1
+  },
+  "assay_type_B": 616,
+  "not_potential_duplicate": 528,
+  "no_validity_flag": 528,
+  "human": 528,
+  "has_smiles": 528,
+  "structure_rejections": {
+    "size_filter": 3
+  },
+  "after_structure_std": 525,
+  "after_exact_dup_removal": 524,
+  "unique_parents_before_conflict_filter": 397,
+  "parents_with_replicates": 50,
+  "replicate_spread_median": 0.3999865615694236,
+  "replicate_spread_gt_1": 14,
+  "unique_parents_final": 383,
+  "pIC50_summary": {
+    "count": 383.0,
+    "mean": 6.352,
+    "std": 1.233,
+    "min": 4.007,
+    "25%": 5.291,
+    "50%": 6.324,
+    "75%": 7.248,
+    "max": 9.301
+  }
+}

@@ -1,0 +1,12 @@
+random82_s0 13s | V3+dockS test R2 0.686 (plain dockS 0.686) | ext R2 -0.397 MAE 0.572 r 0.340
+random82_s1 24s | V3+dockS test R2 0.677 (plain dockS 0.679) | ext R2 -0.401 MAE 0.577 r 0.337
+random82_s2 28s | V3+dockS test R2 0.694 (plain dockS 0.703) | ext R2 -0.413 MAE 0.577 r 0.296
+random82_s3 23s | V3+dockS test R2 0.709 (plain dockS 0.711) | ext R2 -0.574 MAE 0.610 r 0.303
+random82_s4 19s | V3+dockS test R2 0.728 (plain dockS 0.722) | ext R2 -0.468 MAE 0.581 r 0.322
+scaffold82_s0 8s | V3+dockS test R2 0.601 (plain dockS 0.602) | ext R2 -0.481 MAE 0.598 r 0.311
+scaffold82_s1 19s | V3+dockS test R2 0.615 (plain dockS 0.622) | ext R2 -0.601 MAE 0.611 r 0.283
+scaffold82_s2 29s | V3+dockS test R2 0.644 (plain dockS 0.638) | ext R2 -0.440 MAE 0.581 r 0.301
+scaffold82_s3 30s | V3+dockS test R2 0.645 (plain dockS 0.645) | ext R2 -0.492 MAE 0.583 r 0.316
+scaffold82_s4 17s | V3+dockS test R2 0.613 (plain dockS 0.610) | ext R2 -0.369 MAE 0.568 r 0.322
+temporal82 10s | V3+dockS test R2 0.083 (plain dockS 0.124) | ext R2 -0.273 MAE 0.541 r 0.319
+done

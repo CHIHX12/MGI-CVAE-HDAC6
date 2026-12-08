@@ -1,0 +1,14 @@
+using existing render NM1 top
+using existing render NM1 zinc_bound
+using existing render NM2 top
+wrote Fig5_leads
+wrote Fig6_interaction_profile
+ligand       pose  rank  vina   zn
+   NM1        top     1 -7.42 7.36
+   NM1 zinc_bound     8 -6.60 2.59
+   NM2        top     1 -9.72 2.65
+   NM2 zinc_bound     1 -9.72 2.65
+  NM1p        top     1 -8.08 2.51
+  NM1p zinc_bound     1 -8.08 2.51
+  TubA        top     1 -9.81 2.62
+  TubA zinc_bound     1 -9.81 2.62

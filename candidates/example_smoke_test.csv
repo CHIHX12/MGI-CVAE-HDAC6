@@ -1,0 +1,6 @@
+name,smiles
+Tubastatin A (not in curated set; stereo-variant entry is),CN1CCc2c(c3ccccc3n2Cc2ccc(C(=O)NO)cc2)C1
+Ricolinostat (not in curated set),O=C(CCCCCCNC(=O)c1cnc(N(c2ccccc2)c2ccccc2)nc1)NO
+ACY-738 (in training set),O=C(NO)c1cnc(NC2(c3ccccc3)CC2)nc1
+SAHA thiol analogue (hypothetical),SCCCCCCC(=O)Nc1ccccc1
+SAHA hydrazide analogue (hypothetical),NNC(=O)CCCCCCC(=O)Nc1ccccc1

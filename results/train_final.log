@@ -1,0 +1,8 @@
+dmpnn rc 0 
+chemeleon rc 0 
+union compounds 10999 (HDAC6 5810, isoform-only 5189); labels per task: {'HDAC6': 5810, 'HDAC1': 7579, 'HDAC2': 2470, 'HDAC3': 2432, 'HDAC8': 2734, 'HDAC10': 383}
+<PROJECT_ROOT>/scripts/31_multitask_82.py:66: RuntimeWarning: Mean of empty slice
+  Yt = Ymask[rows_tr]; mu = np.nanmean(Yt, 0); sd = np.nanstd(Yt, 0); sd[~np.isfinite(sd) | (sd == 0)] = 1.0; mu[~np.isfinite(mu)] = 0.0
+/home/feng250/miniconda3/envs/tf2-gpu9/lib/python3.10/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+MLP/MT saved

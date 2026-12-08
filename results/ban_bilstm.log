@@ -1,0 +1,4 @@
+graphs built 14s; compounds 11535, >100 atoms: 0; labelled pairs 24000
+  random82_s0 ep 5 val RMSE 0.949 (best 0.949 @ 5) 98s
+  random82_s0 ep 10 val RMSE 0.971 (best 0.876 @ 9) 176s
+  random82_s0 ep 15 val RMSE 0.875 (best 0.851 @ 14) 273s

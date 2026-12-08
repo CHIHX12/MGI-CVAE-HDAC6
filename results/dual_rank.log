@@ -1,0 +1,7 @@
+union compounds 10999 (HDAC6 5810, isoform-only 5189); labels per task: {'HDAC6': 5810, 'HDAC1': 7579, 'HDAC2': 2470, 'HDAC3': 2432, 'HDAC8': 2734, 'HDAC10': 383}
+random82_s0 308s {'V0_reg': (0.659, 0.675, 0.969), 'V3_reg+cls+rank': (0.643, 0.672, 0.974), 'V4_MoE_reg': (0.665, 0.66, 0.968), 'V5_MoE_reg+cls+rank': (0.635, 0.661, 0.96)}
+random82_s1 461s {'V0_reg': (0.67, 0.681, 0.983), 'V3_reg+cls+rank': (0.636, 0.676, 0.992), 'V4_MoE_reg': (0.674, 0.688, 0.97), 'V5_MoE_reg+cls+rank': (0.626, 0.689, 0.991)}
+random82_s2 684s {'V0_reg': (0.676, 0.693, 0.977), 'V3_reg+cls+rank': (0.64, 0.699, 0.971), 'V4_MoE_reg': (0.687, 0.683, 0.973), 'V5_MoE_reg+cls+rank': (0.663, 0.692, 0.968)}
+scaffold82_s0 893s {'V0_reg': (0.546, 0.606, 0.98), 'V3_reg+cls+rank': (0.517, 0.609, 0.977), 'V4_MoE_reg': (0.554, 0.583, 0.976), 'V5_MoE_reg+cls+rank': (0.515, 0.577, 0.971)}
+scaffold82_s1 1073s {'V0_reg': (0.576, 0.659, 0.974), 'V3_reg+cls+rank': (0.554, 0.669, 0.972), 'V4_MoE_reg': (0.598, 0.696, 0.974), 'V5_MoE_reg+cls+rank': (0.57, 0.682, 0.962)}
+scaffold82_s2 1387s {'V0_reg': (0.629, 0.644, 0.981), 'V3_reg+cls+rank': (0.586, 0.64, 0.969), 'V4_MoE_reg': (0.63, 0.649, 0.978), 'V5_MoE_reg+cls+rank': (0.581, 0.652, 0.966)}

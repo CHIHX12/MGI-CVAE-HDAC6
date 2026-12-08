@@ -1,0 +1,10 @@
+random82_s0 273s {'test': 0.637, 'ext': 0.011}
+random82_s1 227s {'test': 0.645, 'ext': -0.085}
+random82_s2 268s {'test': 0.65, 'ext': -0.164}
+random82_s3 282s {'test': 0.646, 'ext': -0.171}
+random82_s4 231s {'test': 0.655, 'ext': -0.139}
+scaffold82_s0 257s {'test': 0.523, 'ext': 0.054}
+scaffold82_s1 291s {'test': 0.562, 'ext': -0.086}
+scaffold82_s2 633s {'test': 0.583, 'ext': 0.067}
+scaffold82_s3 849s {'test': 0.57, 'ext': -0.09}
+scaffold82_s4 746s {'test': 0.566, 'ext': -0.092}

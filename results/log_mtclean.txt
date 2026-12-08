@@ -1,0 +1,13 @@
+union 10999 rows, input dim 9888; labels/task {'HDAC6': 5810, 'HDAC1': 7579, 'HDAC2': 2470, 'HDAC3': 2432, 'HDAC8': 2734, 'HDAC10': 383}
+random82_s0 119s | HDAC6 test R2 MSE=0.691 V3=0.669 | HDAC6 ext R2 MSE=-0.579 V3=-0.413 | isoform test R2 (MSE,V3) {'HDAC1': (0.77, 0.77), 'HDAC2': (0.73, 0.74), 'HDAC3': (0.77, 0.77), 'HDAC8': (0.56, 0.57), 'HDAC10': (0.76, 0.78)}
+random82_s1 117s | HDAC6 test R2 MSE=0.692 V3=0.692 | HDAC6 ext R2 MSE=-0.526 V3=-0.438 | isoform test R2 (MSE,V3) {'HDAC1': (0.8, 0.79), 'HDAC2': (0.74, 0.73), 'HDAC3': (0.76, 0.78), 'HDAC8': (0.52, 0.53), 'HDAC10': (0.46, 0.46)}
+random82_s2 147s | HDAC6 test R2 MSE=0.703 V3=0.701 | HDAC6 ext R2 MSE=-0.550 V3=-0.263 | isoform test R2 (MSE,V3) {'HDAC1': (0.74, 0.74), 'HDAC2': (0.65, 0.66), 'HDAC3': (0.69, 0.69), 'HDAC8': (0.55, 0.55), 'HDAC10': (0.52, 0.52)}
+random82_s3 217s | HDAC6 test R2 MSE=0.728 V3=0.721 | HDAC6 ext R2 MSE=-0.494 V3=-0.438 | isoform test R2 (MSE,V3) {'HDAC1': (0.77, 0.76), 'HDAC2': (0.72, 0.72), 'HDAC3': (0.77, 0.78), 'HDAC8': (0.62, 0.62), 'HDAC10': (0.63, 0.66)}
+random82_s4 205s | HDAC6 test R2 MSE=0.720 V3=0.734 | HDAC6 ext R2 MSE=-0.785 V3=-0.564 | isoform test R2 (MSE,V3) {'HDAC1': (0.78, 0.78), 'HDAC2': (0.7, 0.71), 'HDAC3': (0.69, 0.72), 'HDAC8': (0.54, 0.55), 'HDAC10': (0.59, 0.58)}
+scaffold82_s0 182s | HDAC6 test R2 MSE=0.619 V3=0.603 | HDAC6 ext R2 MSE=-0.655 V3=-0.523 | isoform test R2 (MSE,V3) {'HDAC1': (0.47, 0.47), 'HDAC2': (0.58, 0.55), 'HDAC3': (0.58, 0.57), 'HDAC8': (0.39, 0.4), 'HDAC10': (0.16, 0.22)}
+scaffold82_s1 145s | HDAC6 test R2 MSE=0.608 V3=0.599 | HDAC6 ext R2 MSE=-1.002 V3=-0.548 | isoform test R2 (MSE,V3) {'HDAC1': (0.62, 0.64), 'HDAC2': (0.57, 0.58), 'HDAC3': (0.57, 0.55), 'HDAC8': (0.48, 0.5), 'HDAC10': (0.55, 0.59)}
+scaffold82_s2 212s | HDAC6 test R2 MSE=0.663 V3=0.648 | HDAC6 ext R2 MSE=-0.880 V3=-0.341 | isoform test R2 (MSE,V3) {'HDAC1': (0.68, 0.68), 'HDAC2': (0.63, 0.63), 'HDAC3': (0.68, 0.66), 'HDAC8': (0.46, 0.44), 'HDAC10': (0.56, 0.59)}
+scaffold82_s3 601s | HDAC6 test R2 MSE=0.647 V3=0.649 | HDAC6 ext R2 MSE=-0.862 V3=-0.681 | isoform test R2 (MSE,V3) {'HDAC1': (0.63, 0.64), 'HDAC2': (0.5, 0.52), 'HDAC3': (0.57, 0.58), 'HDAC8': (0.53, 0.48), 'HDAC10': (0.41, 0.42)}
+scaffold82_s4 886s | HDAC6 test R2 MSE=0.619 V3=0.614 | HDAC6 ext R2 MSE=-0.480 V3=-0.399 | isoform test R2 (MSE,V3) {'HDAC1': (0.69, 0.69), 'HDAC2': (0.64, 0.65), 'HDAC3': (0.68, 0.68), 'HDAC8': (0.55, 0.54), 'HDAC10': (0.63, 0.64)}
+temporal82 825s | HDAC6 test R2 MSE=0.050 V3=0.162 | HDAC6 ext R2 MSE=-1.509 V3=-0.188 | isoform test R2 (MSE,V3) {'HDAC1': (0.3, 0.3), 'HDAC2': (0.35, 0.35), 'HDAC3': (0.11, 0.11), 'HDAC8': (-0.05, 0.05), 'HDAC10': (-0.04, -0.21)}
+done

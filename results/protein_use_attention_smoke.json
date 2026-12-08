@@ -1,0 +1,53 @@
+{
+ "HDAC6": {
+  "len": 1215,
+  "pad_mass_frac": -1.1920928955078125e-07,
+  "profile_corr_between_compounds": 0.967472049146107,
+  "top10_hotspots": [
+   11,
+   10,
+   295,
+   294,
+   9,
+   823,
+   156,
+   4,
+   500,
+   230
+  ]
+ },
+ "HDAC1": {
+  "len": 482,
+  "pad_mass_frac": 0.5984548330307007,
+  "profile_corr_between_compounds": 0.9661060748962594,
+  "top10_hotspots": [
+   316,
+   351,
+   313,
+   461,
+   114,
+   190,
+   462,
+   62,
+   357,
+   189
+  ]
+ },
+ "HDAC8": {
+  "len": 377,
+  "pad_mass_frac": 0.6855363845825195,
+  "profile_corr_between_compounds": 0.9624049513410903,
+  "top10_hotspots": [
+   316,
+   335,
+   72,
+   338,
+   326,
+   298,
+   71,
+   319,
+   375,
+   334
+  ]
+ }
+}
