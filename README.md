@@ -6,7 +6,12 @@ Code and data for:
 > \*Corresponding authors.
 > *Interaction-Aware Deep Generative Design with Physics-Guided Zinc-Binding-Group Substitution for
 > Putative CNS-Penetrant HDAC6 Inhibitors.*
-> **Journal of the Chinese Chemical Society**, 2026. DOI: [10.1002/jccs.70311](https://doi.org/10.1002/jccs.70311)
+> **Journal of the Chinese Chemical Society**, 2026 (accepted 24 November 2026; in press).<br>
+> DOI: [10.1002/jccs.70311](https://doi.org/10.1002/jccs.70311) — the DOI resolves once the article is online.
+
+> **Licensing is split.** The code is MIT (`LICENSE`). The data files are **not** — they are
+> adaptations of ChEMBL, which is CC BY-SA 3.0, and share-alike propagates. See `LICENSE-DATA`
+> and the Licensing section below before redistributing anything in `data/` or `results/`.
 
 This repository contains the curation pipeline, the leakage-controlled evaluation, the docking
 protocol, the trained predictors and the figure scripts, so that every value quoted in the paper can be
